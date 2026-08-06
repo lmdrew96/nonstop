@@ -1,20 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Space_Grotesk } from "next/font/google";
+import { Libre_Caslon_Text } from "next/font/google";
+import localFont from "next/font/local";
 import { SerwistProvider } from "@serwist/turbopack/react";
 import { InstallPrompt } from "@/components/InstallPrompt";
 import "./globals.css";
 
-const fraunces = Fraunces({
+const caslon = Libre_Caslon_Text({
   subsets: ["latin"],
-  variable: "--font-fraunces",
-  weight: "variable",
-  axes: ["SOFT", "WONK"],
+  variable: "--font-caslon",
+  weight: ["400", "700"],
 });
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
-  weight: ["400", "500", "600"],
+const engry = localFont({
+  src: "../public/fonts/Engry.ttf",
+  variable: "--font-engry",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1F1F1C",
+  themeColor: "#082235",
   width: "device-width",
   initialScale: 1,
 };
@@ -41,7 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${fraunces.variable} ${spaceGrotesk.variable} h-full antialiased`}
+      className={`${caslon.variable} ${engry.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <SerwistProvider swUrl="/serwist/sw.js">

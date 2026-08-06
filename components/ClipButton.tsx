@@ -23,6 +23,28 @@ function PlayingIcon() {
   );
 }
 
+function renderLabel(label: string) {
+  const nodes = [];
+  const pattern = /\*\*(.+?)\*\*|\*(.+?)\*/g;
+  let lastIndex = 0;
+  let match;
+  let key = 0;
+
+  while ((match = pattern.exec(label)) !== null) {
+    if (match.index > lastIndex) {
+      nodes.push(label.slice(lastIndex, match.index));
+    }
+    nodes.push(
+      match[1] !== undefined ? <strong key={key++}>{match[1]}</strong> : <em key={key++}>{match[2]}</em>
+    );
+    lastIndex = pattern.lastIndex;
+  }
+  if (lastIndex < label.length) {
+    nodes.push(label.slice(lastIndex));
+  }
+  return nodes;
+}
+
 function StarIcon({ filled }: { filled: boolean }) {
   return (
     <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0" aria-hidden="true">
@@ -44,6 +66,7 @@ interface ClipButtonProps {
 export function ClipButton({ clip }: ClipButtonProps) {
   const playing = useIsPlaying(clip.id);
   const favorite = useIsFavorite(clip.id);
+  const plainLabel = clip.label.replace(/\*\*(.+?)\*\*|\*(.+?)\*/g, "$1$2");
 
   const handlePlayClick = () => {
     if (playing) {
@@ -70,7 +93,7 @@ export function ClipButton({ clip }: ClipButtonProps) {
         }`}
       >
         {playing ? <PlayingIcon /> : <PlayIcon />}
-        <span className="text-xs font-medium leading-tight">{clip.label}</span>
+        <span className="text-xs font-medium leading-tight">{renderLabel(clip.label)}</span>
         <span className="text-[10px] font-normal leading-tight opacity-60">
           {Array.isArray(clip.character) ? clip.character.join(", ") : clip.character}
         </span>
@@ -79,7 +102,7 @@ export function ClipButton({ clip }: ClipButtonProps) {
         type="button"
         onClick={() => toggleFavorite(clip.id)}
         aria-pressed={favorite}
-        aria-label={favorite ? `Remove ${clip.label} from favorites` : `Add ${clip.label} to favorites`}
+        aria-label={favorite ? `Remove ${plainLabel} from favorites` : `Add ${plainLabel} to favorites`}
         className={`absolute right-1 top-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${
           favorite ? "text-[var(--color-accent)]" : "opacity-50 hover:opacity-90"
         }`}

@@ -1,7 +1,7 @@
 [
   {
     "id": "alexander-hamilton-bang",
-    "label": "Alexander Hamilton!",
+    "label": "**Alexander Hamilton!**",
     "character": "Company",
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/Alexander%20Hamilton!.mp3",
@@ -102,7 +102,7 @@
   },
   {
     "id": "damn-fool-that-shot-him",
-    "label": "I'm the Damn Fool That Shot Him!",
+    "label": "I'm the **Damn Fool** That Shot Him!",
     "character": "Burr",
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/I'm%20the%20Damn%20Fool%20That%20Shot%20Him.mp3",
@@ -160,7 +160,7 @@
   },
   {
     "id": "he-looked-at-me-like-i-was-stupid-i-m-not-stupid",
-    "label": "He Looked at Me Like I Was Stupid (I'm Not Stupid).",
+    "label": "He Looked at Me Like I Was Stupid *(I'm Not Stupid)*.",
     "character": "Hamilton",
     "song": "Aaron Burr, Sir",
     "audioUrl": "He%20Looked%20at%20Me%20Like%20I%20Was%20Stupid%20(I'm%20Not%20Stupid)..mp3",
@@ -171,7 +171,7 @@
   },
   {
     "id": "you-punched-the-bursar-yes",
-    "label": "You Punched the Bursar...? Yes!",
+    "label": "You Punched the Bursar...? *Yes!*",
     "character": [
       "Hamilton",
       "Burr"
@@ -185,7 +185,7 @@
   },
   {
     "id": "i-may-have-punched-him-it-s-a-blur-sir",
-    "label": "I May Have Punched Him. It's a Blur, Sir.",
+    "label": "I *May* Have Punched Him. It's a Blur, Sir.",
     "character": "Hamilton",
     "song": "Aaron Burr, Sir",
     "audioUrl": "I%20May%20Have%20Punched%20Him.%20It's%20a%20Blur%2C%20Sir..mp3",
@@ -196,7 +196,7 @@
   },
   {
     "id": "sir",
-    "label": "Sir!",
+    "label": "*Sir!*",
     "character": "Hamilton",
     "song": "Aaron Burr, Sir",
     "audioUrl": "Sir!.mp3",
@@ -292,7 +292,7 @@
   },
   {
     "id": "who-are-you-2",
-    "label": "Who Are You???",
+    "label": "Who Are *You*???",
     "character": "Lafayette",
     "song": "Aaron Burr, Sir",
     "audioUrl": "Who%20Are%20You%3F%3F%3F.mp3",
@@ -323,7 +323,7 @@
   },
   {
     "id": "let-s-raise-a-couple-more-to-the-revolution",
-    "label": "Let's Raise a Couple More to the Revolution!",
+    "label": "Let's Raise a Couple More **to the Revolution!**",
     "character": [
       "Laurens",
       "Lafayette",
@@ -340,7 +340,7 @@
   },
   {
     "id": "brrrah-brrrah",
-    "label": "Brrrah! Brrrah!",
+    "label": "*Brrrah! Brrrah!*",
     "character": "Mulligan",
     "song": "Aaron Burr, Sir",
     "audioUrl": "Brrrah!%20Brrrah!.mp3",
@@ -351,7 +351,7 @@
   },
   {
     "id": "tell-the-king-casse-toi",
-    "label": "Tell the King \"Casse-Toi!\"",
+    "label": "Tell the King \"*Casse-Toi!*\"",
     "character": "Lafayette",
     "song": "Aaron Burr, Sir",
     "audioUrl": "Tell%20the%20King%20%22Casse-Toi!%22.mp3",
@@ -364,7 +364,7 @@
   },
   {
     "id": "oui-oui-mon-ami-je-m-appelle-lafayette",
-    "label": "Oui, Oui, Mon Ami. Je M'Appelle Lafayette",
+    "label": "*Oui, Oui, Mon Ami. Je M'Appelle Lafayette*",
     "character": "Lafayette",
     "song": "Aaron Burr, Sir",
     "audioUrl": "Oui%2C%20Oui%2C%20Mon%20Ami.%20Je%20M'Appelle%20Lafayette.mp3",
@@ -372,17 +372,6 @@
       "french",
       "iconic",
       "introduction"
-    ]
-  },
-  {
-    "id": "cuz-i-will-pow-chicka-brrrap-these-cops-til-i-m-free",
-    "label": "Cuz I Will Pow Chicka-Brrrap These Cops Til I'm Free",
-    "character": "Laurens",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Cuz%20I%20Will%20Pow%20Chicka-Brrrap%20These%20Cops%20Til%20I'm%20Free.mp3",
-    "tags": [
-      "iconic",
-      "fuck 12"
     ]
   }
 ]

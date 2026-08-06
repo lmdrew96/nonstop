@@ -33,7 +33,10 @@ export default function Home() {
   return (
     <main className="flex flex-1 flex-col gap-6 bg-[var(--color-background)] px-4 py-6 sm:px-8">
       <div className="flex items-center justify-between gap-4">
-        <h1 className="text-2xl font-semibold">NonStop</h1>
+        <div className="flex flex-col gap-1">
+          <h1 className="text-3xl font-semibold">NonStop</h1>
+          <p className="text-sm opacity-70">Testing</p>
+        </div>
         <StopAllButton />
       </div>
       <FavoritesRow clips={allClips} />

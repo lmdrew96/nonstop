@@ -1,14 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap');
 @import "tailwindcss";
 
 :root {
   /* Hamilton-era palette (palette16.jpg, credit palettepoint.com) */
-  --background: #1f1f1c; /* Petroleum */
+  --background: #082235; /* Petroleum */
   --foreground: #ebe7d9; /* Dried Coconut — text on background */
   --surface: #998977; /* Curio Brown — card/button surface */
-  --surface-foreground: #1f1f1c; /* text on surface, kept dark for contrast */
-  --border: #cdbb99; /* Intimate Journal */
+  --surface-foreground: #082235; /* text on surface, kept dark for contrast */
+  --border: #708377; /* Intimate Journal */
   --accent: #bb853e; /* Amber Essence — buttons, now-playing glow, favorites */
-  --accent-foreground: #1f1f1c; /* text on accent-filled elements */
+  --accent-foreground: #082235; /* text on accent-filled elements */
   --accent-secondary: #416075; /* Steel Blue Grey — tabs, links */
   --accent-deep: #6b492a; /* Cafe Royale — deep accent, header eyebrow */
 }
@@ -23,21 +24,21 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-accent-secondary: var(--accent-secondary);
   --color-accent-deep: var(--accent-deep);
-  --font-display: var(--font-fraunces);
-  --font-sans: var(--font-space-grotesk);
+  --font-display: var(--font-engry);
+  --font-sans: var(--font-caslon);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), system-ui, sans-serif;
+  font-family: var(--font-sans), system-ui, serif;
 }
 
 h1,
 h2,
 h3,
 h4 {
-  font-family: var(--font-display), Georgia, serif;
+  font-family: var(--font-display), serif;
   font-variation-settings: "SOFT" 0, "WONK" 1;
   line-height: 1.1;
 }
