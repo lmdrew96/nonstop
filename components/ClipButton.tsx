@@ -7,7 +7,7 @@ import { toggleFavorite, useIsFavorite } from "@/lib/favorites";
 
 function PlayIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5 shrink-0" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 shrink-0" aria-hidden="true">
       <path d="M7 5.5v13a1 1 0 0 0 1.5.87l11-6.5a1 1 0 0 0 0-1.74l-11-6.5A1 1 0 0 0 7 5.5Z" fill="currentColor" />
     </svg>
   );
@@ -15,7 +15,7 @@ function PlayIcon() {
 
 function PlayingIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5 shrink-0" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 shrink-0" aria-hidden="true">
       <rect x="5" y="9" width="3" height="6" rx="1" fill="currentColor" className="clip-eq-bar" style={{ animationDelay: "0ms" }} />
       <rect x="10.5" y="5" width="3" height="14" rx="1" fill="currentColor" className="clip-eq-bar" style={{ animationDelay: "150ms" }} />
       <rect x="16" y="8" width="3" height="8" rx="1" fill="currentColor" className="clip-eq-bar" style={{ animationDelay: "300ms" }} />
@@ -25,7 +25,7 @@ function PlayingIcon() {
 
 function StarIcon({ filled }: { filled: boolean }) {
   return (
-    <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" aria-hidden="true">
+    <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 shrink-0" aria-hidden="true">
       <path
         d="M12 3.5l2.6 5.4 5.9.7-4.3 4.1 1 5.9L12 16.9l-5.2 2.7 1-5.9-4.3-4.1 5.9-.7L12 3.5Z"
         fill={filled ? "currentColor" : "none"}
@@ -55,7 +55,7 @@ export function ClipButton({ clip }: ClipButtonProps) {
 
   return (
     <div
-      className={`clip-button flex min-h-16 items-stretch rounded-xl border transition-colors ${
+      className={`clip-button group relative flex aspect-square flex-col items-stretch rounded-xl border transition-colors ${
         playing
           ? "clip-playing border-[var(--color-accent)] bg-[var(--color-accent)]/10 text-[var(--color-accent)]"
           : "border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-surface-foreground)]"
@@ -65,16 +65,14 @@ export function ClipButton({ clip }: ClipButtonProps) {
         type="button"
         onClick={handlePlayClick}
         aria-pressed={playing}
-        className={`flex flex-1 items-center gap-2 rounded-l-xl px-4 py-3 text-left text-sm font-medium ${
+        className={`flex flex-1 flex-col items-center justify-center gap-1 rounded-xl px-2 py-2 text-center ${
           playing ? "" : "hover:border-[var(--color-accent)]"
         }`}
       >
         {playing ? <PlayingIcon /> : <PlayIcon />}
-        <span className="flex flex-col">
-          <span>{clip.label}</span>
-          <span className="text-xs font-normal opacity-60">
-            {Array.isArray(clip.character) ? clip.character.join(", ") : clip.character}
-          </span>
+        <span className="line-clamp-2 text-xs font-medium leading-tight">{clip.label}</span>
+        <span className="line-clamp-1 text-[10px] font-normal opacity-60">
+          {Array.isArray(clip.character) ? clip.character.join(", ") : clip.character}
         </span>
       </button>
       <button
@@ -82,7 +80,7 @@ export function ClipButton({ clip }: ClipButtonProps) {
         onClick={() => toggleFavorite(clip.id)}
         aria-pressed={favorite}
         aria-label={favorite ? `Remove ${clip.label} from favorites` : `Add ${clip.label} to favorites`}
-        className={`flex w-11 shrink-0 items-center justify-center rounded-r-xl ${
+        className={`absolute right-1 top-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${
           favorite ? "text-[var(--color-accent)]" : "opacity-50 hover:opacity-90"
         }`}
       >

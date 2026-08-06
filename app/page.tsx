@@ -46,7 +46,7 @@ export default function Home() {
         onSelectCharacter={handleSelectCharacter}
         onSelectSong={setSong}
       />
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-7">
         {visibleClips.map((clip) => (
           <ClipButton key={clip.id} clip={clip} />
         ))}
