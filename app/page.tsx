@@ -1,17 +1,50 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { CategoryTabs } from "@/components/CategoryTabs";
 import { ClipButton } from "@/components/ClipButton";
-import { getAllClips } from "@/lib/clips";
+import { filterClips, getAllClips, getCharacters, getSongs } from "@/lib/clips";
 
 export default function Home() {
-  const clips = getAllClips();
+  const allClips = useMemo(() => getAllClips(), []);
+  const [character, setCharacter] = useState<string | null>(null);
+  const [song, setSong] = useState<string | null>(null);
+
+  const characters = useMemo(() => getCharacters(allClips), [allClips]);
+  const songs = useMemo(() => {
+    const scoped = character ? allClips.filter((c) => c.character === character) : allClips;
+    return getSongs(scoped);
+  }, [allClips, character]);
+
+  const visibleClips = useMemo(
+    () => filterClips(allClips, { character: character ?? undefined, song: song ?? undefined }),
+    [allClips, character, song],
+  );
+
+  const handleSelectCharacter = (next: string | null) => {
+    setCharacter(next);
+    setSong(null);
+  };
 
   return (
     <main className="flex flex-1 flex-col gap-6 bg-[var(--color-background)] px-4 py-6 sm:px-8">
       <h1 className="text-2xl font-semibold">NonStop</h1>
+      <CategoryTabs
+        characters={characters}
+        songs={songs}
+        selectedCharacter={character}
+        selectedSong={song}
+        onSelectCharacter={handleSelectCharacter}
+        onSelectSong={setSong}
+      />
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {clips.map((clip) => (
+        {visibleClips.map((clip) => (
           <ClipButton key={clip.id} clip={clip} />
         ))}
       </div>
+      {visibleClips.length === 0 && (
+        <p className="text-sm opacity-70">No clips match this filter yet.</p>
+      )}
     </main>
   );
 }
