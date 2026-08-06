@@ -32,7 +32,7 @@ export function SearchBar({ value, onChange }: SearchBarProps) {
         onChange={(e) => onChange(e.target.value)}
         placeholder="Search clips, characters, tags..."
         aria-label="Search clips"
-        className="min-h-11 flex-1 bg-transparent text-sm text-[var(--color-foreground)] outline-none placeholder:opacity-60"
+        className="min-h-11 flex-1 bg-transparent text-sm text-[var(--color-surface-foreground)] outline-none placeholder:opacity-60"
       />
       {value && (
         <button

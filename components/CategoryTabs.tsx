@@ -72,15 +72,15 @@ export function CategoryTabs({
 function tabClass(active: boolean): string {
   return `flex min-h-11 items-center rounded-full px-4 text-sm font-medium transition-colors ${
     active
-      ? "bg-[var(--color-accent)] text-[var(--color-background)]"
-      : "border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-foreground)] hover:border-[var(--color-accent)]"
+      ? "bg-[var(--color-accent-secondary)] text-[var(--color-foreground)]"
+      : "border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-surface-foreground)] hover:border-[var(--color-accent-secondary)]"
   }`;
 }
 
 function chipClass(active: boolean): string {
   return `flex min-h-11 items-center rounded-full border px-3 text-xs font-medium transition-colors ${
     active
-      ? "border-[var(--color-accent)] bg-[var(--color-accent)]/20 text-[var(--color-accent)]"
+      ? "border-[var(--color-accent-secondary)] bg-[var(--color-accent-secondary)]/20 text-[var(--color-foreground)]"
       : "border-[var(--color-border)] text-[var(--color-foreground)] opacity-80 hover:opacity-100"
   }`;
 }

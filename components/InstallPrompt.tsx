@@ -28,12 +28,12 @@ export function InstallPrompt() {
   };
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 border-t border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-3 text-sm sm:bottom-4 sm:left-1/2 sm:right-auto sm:w-auto sm:-translate-x-1/2 sm:rounded-full sm:border sm:shadow-lg">
+    <div className="fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 border-t border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-3 text-sm text-[var(--color-surface-foreground)] sm:bottom-4 sm:left-1/2 sm:right-auto sm:w-auto sm:-translate-x-1/2 sm:rounded-full sm:border sm:shadow-lg">
       <span>Install NonStop for offline access</span>
       <div className="flex gap-2">
         <button
           onClick={handleInstall}
-          className="rounded-full bg-[var(--color-accent)] px-3 py-1 font-medium text-[var(--color-background)]"
+          className="rounded-full bg-[var(--color-accent)] px-3 py-1 font-medium text-[var(--color-accent-foreground)]"
         >
           Install
         </button>

@@ -1,37 +1,45 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-  --surface: #f2f2f2;
-  --border: #d4d4d4;
-  --accent: #396478;
+  /* Hamilton-era palette (palette16.jpg, credit palettepoint.com) */
+  --background: #1f1f1c; /* Petroleum */
+  --foreground: #ebe7d9; /* Dried Coconut — text on background */
+  --surface: #998977; /* Curio Brown — card/button surface */
+  --surface-foreground: #1f1f1c; /* text on surface, kept dark for contrast */
+  --border: #cdbb99; /* Intimate Journal */
+  --accent: #bb853e; /* Amber Essence — buttons, now-playing glow, favorites */
+  --accent-foreground: #1f1f1c; /* text on accent-filled elements */
+  --accent-secondary: #416075; /* Steel Blue Grey — tabs, links */
+  --accent-deep: #6b492a; /* Cafe Royale — deep accent, header eyebrow */
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-surface: var(--surface);
+  --color-surface-foreground: var(--surface-foreground);
   --color-border: var(--border);
   --color-accent: var(--accent);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-    --surface: #171717;
-    --border: #2e2e2e;
-    --accent: #5b93ab;
-  }
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-accent-deep: var(--accent-deep);
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-space-grotesk);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display), Georgia, serif;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+  line-height: 1.1;
 }
 
 @keyframes clip-glow {

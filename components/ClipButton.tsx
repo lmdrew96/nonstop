@@ -58,7 +58,7 @@ export function ClipButton({ clip }: ClipButtonProps) {
       className={`clip-button flex min-h-16 items-stretch rounded-xl border transition-colors ${
         playing
           ? "clip-playing border-[var(--color-accent)] bg-[var(--color-accent)]/10 text-[var(--color-accent)]"
-          : "border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-foreground)]"
+          : "border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-surface-foreground)]"
       }`}
     >
       <button
