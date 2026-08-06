@@ -114,185 +114,275 @@
   {
     "id": "show-time",
     "label": "Show Time!",
-    "character": "",
-    "song": "",
+    "character": [
+      "Laurens",
+      "Mulligan"
+    ],
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Show%20Time!.mp3",
-    "tags": []
+    "tags": [
+      "drunk",
+      "funny"
+    ]
   },
   {
     "id": "yo-what-time-is-it",
     "label": "Yo, What Time Is It?",
-    "character": "",
-    "song": "",
+    "character": "Laurens",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Yo%2C%20What%20Time%20Is%20It%3F.mp3",
-    "tags": []
+    "tags": [
+      "drunk",
+      "loud"
+    ]
   },
   {
     "id": "smile-more",
     "label": "Smile More",
-    "character": "",
-    "song": "",
+    "character": "Burr",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Smile%20More.mp3",
-    "tags": []
+    "tags": [
+      "iconic",
+      "advice"
+    ]
   },
   {
     "id": "talk-less",
     "label": "Talk. Less.",
-    "character": "",
-    "song": "",
+    "character": "Burr",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Talk.%20Less..mp3",
-    "tags": []
+    "tags": [
+      "iconic",
+      "advice"
+    ]
   },
   {
     "id": "he-looked-at-me-like-i-was-stupid-i-m-not-stupid",
     "label": "He Looked at Me Like I Was Stupid (I'm Not Stupid).",
-    "character": "",
-    "song": "",
+    "character": "Hamilton",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "He%20Looked%20at%20Me%20Like%20I%20Was%20Stupid%20(I'm%20Not%20Stupid)..mp3",
-    "tags": []
+    "tags": [
+      "funny",
+      "iconic"
+    ]
   },
   {
     "id": "you-punched-the-bursar-yes",
     "label": "You Punched the Bursar...? Yes!",
-    "character": "",
-    "song": "",
+    "character": [
+      "Hamilton",
+      "Burr"
+    ],
+    "song": "Aaron Burr, Sir",
     "audioUrl": "You%20Punched%20the%20Bursar...%3F%20Yes!.mp3",
-    "tags": []
+    "tags": [
+      "funny",
+      "iconic"
+    ]
   },
   {
     "id": "i-may-have-punched-him-it-s-a-blur-sir",
     "label": "I May Have Punched Him. It's a Blur, Sir.",
-    "character": "",
-    "song": "",
+    "character": "Hamilton",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "I%20May%20Have%20Punched%20Him.%20It's%20a%20Blur%2C%20Sir..mp3",
-    "tags": []
+    "tags": [
+      "funny",
+      "iconic"
+    ]
   },
   {
     "id": "sir",
     "label": "Sir!",
-    "character": "",
-    "song": "",
+    "character": "Hamilton",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Sir!.mp3",
-    "tags": []
+    "tags": [
+      "funny",
+      "iconic"
+    ]
   },
   {
     "id": "i-m-getting-nervous",
     "label": "I'm Getting Nervous",
-    "character": "",
-    "song": "",
+    "character": "Burr",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "I'm%20Getting%20Nervous.mp3",
-    "tags": []
+    "tags": [
+      "funny",
+      "iconic",
+      "awkward"
+    ]
   },
   {
     "id": "i-m-alexander-hamilton-i-m-at-your-service-sir",
     "label": "I'm Alexander Hamilton. I'm at Your Service, Sir.",
-    "character": "",
-    "song": "",
+    "character": "Hamilton",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "I'm%20Alexander%20Hamilton.%20I'm%20at%20Your%20Service%2C%20Sir..mp3",
-    "tags": []
+    "tags": [
+      "iconic",
+      "introduction"
+    ]
   },
   {
     "id": "ooh-who-is-this-kid-what-s-he-gon-do",
     "label": "Ooh, Who Is This Kid? What's He Gon Do?",
-    "character": "",
-    "song": "",
+    "character": [
+      "Laurens",
+      "Lafayette",
+      "Mulligan"
+    ],
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Ooh%2C%20Who%20Is%20This%20Kid%3F%20What's%20He%20Gon%20Do%3F.mp3",
-    "tags": []
+    "tags": [
+      "trio",
+      "iconic",
+      "question"
+    ]
   },
   {
     "id": "oh-well-sure-sir",
     "label": "Oh! Well, Sure, Sir!",
-    "character": "",
-    "song": "",
+    "character": "Hamilton",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Oh!%20Well%2C%20Sure%2C%20Sir!.mp3",
-    "tags": []
+    "tags": [
+      "iconic",
+      "awkward"
+    ]
   },
   {
     "id": "pardon-me-are-you-aaron-burr-sir",
     "label": "Pardon Me, Are You Aaron Burr, Sir?",
-    "character": "",
-    "song": "",
+    "character": "Hamilton",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Pardon%20Me%2C%20Are%20You%20Aaron%20Burr%2C%20Sir%3F.mp3",
-    "tags": []
+    "tags": [
+      "iconic",
+      "question"
+    ]
   },
   {
     "id": "new-york-city",
     "label": "New York City",
-    "character": "",
-    "song": "",
+    "character": "Company",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "New%20York%20City.mp3",
-    "tags": []
+    "tags": [
+      "iconic",
+      "opener",
+      "intro"
+    ]
   },
   {
     "id": "1776",
     "label": "1776",
-    "character": "",
-    "song": "",
+    "character": "Company",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "1776.mp3",
-    "tags": []
-  },
-  {
-    "id": "who-are-you",
-    "label": "Who Are You???",
-    "character": "",
-    "song": "",
-    "audioUrl": "Who%20Are%20You%3F%3F%3F.mp3",
-    "tags": []
+    "tags": [
+      "iconic",
+      "opener",
+      "intro"
+    ]
   },
   {
     "id": "who-are-you-2",
+    "label": "Who Are You???",
+    "character": "Lafayette",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "Who%20Are%20You%3F%3F%3F.mp3",
+    "tags": [
+      "question",
+      "french"
+    ]
+  },
+  {
+    "id": "who-are-you",
     "label": "Who Are You?",
-    "character": "",
-    "song": "",
+    "character": "Mulligan",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Who%20Are%20You%3F.mp3",
-    "tags": []
+    "tags": [
+      "question"
+    ]
   },
   {
     "id": "ooh-who-are-you",
     "label": "Ooh, Who Are You?",
-    "character": "",
-    "song": "",
+    "character": "Laurens",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Ooh%2C%20Who%20Are%20You%3F.mp3",
-    "tags": []
+    "tags": [
+      "question"
+    ]
   },
   {
     "id": "let-s-raise-a-couple-more-to-the-revolution",
     "label": "Let's Raise a Couple More to the Revolution!",
-    "character": "",
-    "song": "",
+    "character": [
+      "Laurens",
+      "Lafayette",
+      "Mulligan"
+    ],
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Let's%20Raise%20a%20Couple%20More%20to%20the%20Revolution!.mp3",
-    "tags": []
+    "tags": [
+      "trio",
+      "iconic",
+      "drinking",
+      "drunk"
+    ]
   },
   {
     "id": "brrrah-brrrah",
     "label": "Brrrah! Brrrah!",
-    "character": "",
-    "song": "",
+    "character": "Mulligan",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Brrrah!%20Brrrah!.mp3",
-    "tags": []
+    "tags": [
+      "sounds",
+      "gunfire"
+    ]
   },
   {
     "id": "tell-the-king-casse-toi",
     "label": "Tell the King \"Casse-Toi!\"",
-    "character": "",
-    "song": "",
+    "character": "Lafayette",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Tell%20the%20King%20%22Casse-Toi!%22.mp3",
-    "tags": []
+    "tags": [
+      "french",
+      "iconic",
+      "cuss",
+      "curse"
+    ]
   },
   {
     "id": "oui-oui-mon-ami-je-m-appelle-lafayette",
     "label": "Oui, Oui, Mon Ami. Je M'Appelle Lafayette",
-    "character": "",
-    "song": "",
+    "character": "Lafayette",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Oui%2C%20Oui%2C%20Mon%20Ami.%20Je%20M'Appelle%20Lafayette.mp3",
-    "tags": []
+    "tags": [
+      "french",
+      "iconic",
+      "introduction"
+    ]
   },
   {
     "id": "cuz-i-will-pow-chicka-brrrap-these-cops-til-i-m-free",
     "label": "Cuz I Will Pow Chicka-Brrrap These Cops Til I'm Free",
-    "character": "",
-    "song": "",
+    "character": "Laurens",
+    "song": "Aaron Burr, Sir",
     "audioUrl": "Cuz%20I%20Will%20Pow%20Chicka-Brrrap%20These%20Cops%20Til%20I'm%20Free.mp3",
-    "tags": []
+    "tags": [
+      "iconic",
+      "fuck 12"
+    ]
   }
 ]
