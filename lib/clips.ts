@@ -1,3 +1,4 @@
+import Fuse from "fuse.js";
 import clipsData from "@/data/clips.json";
 
 export interface Clip {
@@ -46,13 +47,16 @@ export function filterClips(clips: Clip[], { character, song }: ClipFilters): Cl
 }
 
 export function searchClips(clips: Clip[], query: string): Clip[] {
-  const q = query.trim().toLowerCase();
+  const q = query.trim();
   if (!q) return clips;
-  return clips.filter(
-    (c) =>
-      c.label.toLowerCase().includes(q) ||
-      c.character.toLowerCase().includes(q) ||
-      c.song.toLowerCase().includes(q) ||
-      (c.tags ?? []).some((t) => t.toLowerCase().includes(q)),
-  );
+  const fuse = new Fuse(clips, {
+    keys: [
+      { name: "label", weight: 0.6 },
+      { name: "character", weight: 0.25 },
+      { name: "tags", weight: 0.15 },
+    ],
+    threshold: 0.3,
+    ignoreLocation: true,
+  });
+  return fuse.search(q).map((result) => result.item);
 }

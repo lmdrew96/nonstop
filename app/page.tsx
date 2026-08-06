@@ -3,12 +3,14 @@
 import { useMemo, useState } from "react";
 import { CategoryTabs } from "@/components/CategoryTabs";
 import { ClipButton } from "@/components/ClipButton";
-import { filterClips, getAllClips, getCharacters, getSongs } from "@/lib/clips";
+import { SearchBar } from "@/components/SearchBar";
+import { filterClips, getAllClips, getCharacters, getSongs, searchClips } from "@/lib/clips";
 
 export default function Home() {
   const allClips = useMemo(() => getAllClips(), []);
   const [character, setCharacter] = useState<string | null>(null);
   const [song, setSong] = useState<string | null>(null);
+  const [query, setQuery] = useState("");
 
   const characters = useMemo(() => getCharacters(allClips), [allClips]);
   const songs = useMemo(() => {
@@ -16,10 +18,10 @@ export default function Home() {
     return getSongs(scoped);
   }, [allClips, character]);
 
-  const visibleClips = useMemo(
-    () => filterClips(allClips, { character: character ?? undefined, song: song ?? undefined }),
-    [allClips, character, song],
-  );
+  const visibleClips = useMemo(() => {
+    const scoped = filterClips(allClips, { character: character ?? undefined, song: song ?? undefined });
+    return searchClips(scoped, query);
+  }, [allClips, character, song, query]);
 
   const handleSelectCharacter = (next: string | null) => {
     setCharacter(next);
@@ -29,6 +31,7 @@ export default function Home() {
   return (
     <main className="flex flex-1 flex-col gap-6 bg-[var(--color-background)] px-4 py-6 sm:px-8">
       <h1 className="text-2xl font-semibold">NonStop</h1>
+      <SearchBar value={query} onChange={setQuery} />
       <CategoryTabs
         characters={characters}
         songs={songs}
