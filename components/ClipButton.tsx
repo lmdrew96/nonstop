@@ -72,7 +72,9 @@ export function ClipButton({ clip }: ClipButtonProps) {
         {playing ? <PlayingIcon /> : <PlayIcon />}
         <span className="flex flex-col">
           <span>{clip.label}</span>
-          <span className="text-xs font-normal opacity-60">{clip.character}</span>
+          <span className="text-xs font-normal opacity-60">
+            {Array.isArray(clip.character) ? clip.character.join(", ") : clip.character}
+          </span>
         </span>
       </button>
       <button

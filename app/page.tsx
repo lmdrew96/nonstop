@@ -16,7 +16,7 @@ export default function Home() {
 
   const characters = useMemo(() => getCharacters(allClips), [allClips]);
   const songs = useMemo(() => {
-    const scoped = character ? allClips.filter((c) => c.character === character) : allClips;
+    const scoped = character ? filterClips(allClips, { character }) : allClips;
     return getSongs(scoped);
   }, [allClips, character]);
 

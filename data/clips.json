@@ -10,7 +10,7 @@
   {
     "id": "alexander-hamilton-question",
     "label": "Alexander Hamilton?",
-    "character": "Burr",
+    "character": "Hamilton",
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/Alexander%20Hamilton%3F.mp3",
     "tags": ["iconic", "opener"]
@@ -26,31 +26,15 @@
   {
     "id": "wass-yo-name-man",
     "label": "Wass Yo Name, Man?",
-    "character": "Company",
+    "character": "Burr",
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/Wass%20Yo%20Name%20Man%3F.mp3",
     "tags": ["hype"]
   },
   {
-    "id": "never-backed-down",
-    "label": "Never Backed Down",
-    "character": "Hamilton",
-    "song": "Alexander Hamilton",
-    "audioUrl": "/audio/Never%20Backed%20Down.mp3",
-    "tags": ["hype"]
-  },
-  {
-    "id": "burr-drill",
-    "label": "Burr Drill",
-    "character": "Burr",
-    "song": "Alexander Hamilton",
-    "audioUrl": "/audio/Burr%20Drill.mp3",
-    "tags": ["hype"]
-  },
-  {
     "id": "me-i-loved-him",
     "label": "Me? I Loved Him.",
-    "character": "Angelica",
+    "character": ["Angelica", "Eliza", "Maria"],
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/Me%3F%20I%20Loved%20Him.mp3",
     "tags": ["sad"]
@@ -58,7 +42,7 @@
   {
     "id": "me-i-trusted-him",
     "label": "Me? I Trusted Him.",
-    "character": "Eliza",
+    "character": "Washington",
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/Me%3F%20I%20Trusted%20Him.mp3",
     "tags": ["sad"]
@@ -66,7 +50,7 @@
   {
     "id": "we-fought-with-him",
     "label": "We Fought with Him.",
-    "character": "Company",
+    "character": ["Lafayette", "Laurens", "Mulligan"],
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/We%20Fought%20with%20Him.mp3",
     "tags": ["sad"]
@@ -74,7 +58,7 @@
   {
     "id": "me-i-died-for-him",
     "label": "Me? I Died for Him.",
-    "character": "Laurens",
+    "character": ["Laurens", "Philip"],
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/Me%20I%20Died%20for%20Him.mp3",
     "tags": ["sad"]

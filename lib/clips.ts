@@ -4,11 +4,15 @@ import clipsData from "@/data/clips.json";
 export interface Clip {
   id: string;
   label: string;
-  character: string;
+  character: string | string[];
   song: string;
   audioUrl: string;
   durationMs?: number;
   tags?: string[];
+}
+
+function characterList(character: string | string[]): string[] {
+  return Array.isArray(character) ? character : [character];
 }
 
 export function getAllClips(): Clip[] {
@@ -29,7 +33,7 @@ export function resolveAudioUrl(audioUrl: string): string {
 }
 
 export function getCharacters(clips: Clip[] = getAllClips()): string[] {
-  return Array.from(new Set(clips.map((c) => c.character))).sort();
+  return Array.from(new Set(clips.flatMap((c) => characterList(c.character)))).sort();
 }
 
 export function getSongs(clips: Clip[] = getAllClips()): string[] {
@@ -43,7 +47,9 @@ export interface ClipFilters {
 
 export function filterClips(clips: Clip[], { character, song }: ClipFilters): Clip[] {
   return clips.filter(
-    (c) => (!character || c.character === character) && (!song || c.song === song),
+    (c) =>
+      (!character || characterList(c.character).includes(character)) &&
+      (!song || c.song === song),
   );
 }
 
