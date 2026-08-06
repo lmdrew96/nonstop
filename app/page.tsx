@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { CategoryTabs } from "@/components/CategoryTabs";
 import { ClipButton } from "@/components/ClipButton";
+import { FavoritesRow } from "@/components/FavoritesRow";
 import { SearchBar } from "@/components/SearchBar";
 import { filterClips, getAllClips, getCharacters, getSongs, searchClips } from "@/lib/clips";
 
@@ -31,6 +32,7 @@ export default function Home() {
   return (
     <main className="flex flex-1 flex-col gap-6 bg-[var(--color-background)] px-4 py-6 sm:px-8">
       <h1 className="text-2xl font-semibold">NonStop</h1>
+      <FavoritesRow clips={allClips} />
       <SearchBar value={query} onChange={setQuery} />
       <CategoryTabs
         characters={characters}
