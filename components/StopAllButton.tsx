@@ -1,0 +1,28 @@
+"use client";
+
+import { stopAllClips, usePlayingCount } from "@/lib/audioManager";
+
+function StopIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4 shrink-0" aria-hidden="true">
+      <rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" />
+    </svg>
+  );
+}
+
+export function StopAllButton() {
+  const playingCount = usePlayingCount();
+
+  if (playingCount === 0) return null;
+
+  return (
+    <button
+      type="button"
+      onClick={stopAllClips}
+      className="flex min-h-11 items-center gap-2 rounded-full bg-[var(--color-accent)] px-4 text-sm font-medium text-[var(--color-background)]"
+    >
+      <StopIcon />
+      Stop all ({playingCount})
+    </button>
+  );
+}
