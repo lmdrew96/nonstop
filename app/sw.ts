@@ -13,7 +13,7 @@ declare global {
 declare const self: ServiceWorkerGlobalScope;
 
 const clipAudioCache: RuntimeCaching = {
-  matcher: /\/audio\/.*\.mp3$|\.r2\.dev\/.*\.mp3$/i,
+  matcher: /\.mp3(\?.*)?$/i,
   handler: new CacheFirst({
     cacheName: "clip-audio",
     plugins: [

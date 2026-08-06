@@ -14,6 +14,18 @@ export function getAllClips(): Clip[] {
   return clipsData as Clip[];
 }
 
+/**
+ * clips.json can store either a full URL (R2, or any other host) or a path
+ * relative to the R2 public bucket. Relative paths resolve against
+ * NEXT_PUBLIC_R2_PUBLIC_BASE_URL when set, and fall back to /public/audio
+ * (the current local dev clips) otherwise.
+ */
+export function resolveAudioUrl(audioUrl: string): string {
+  if (/^https?:\/\//i.test(audioUrl)) return audioUrl;
+  const base = process.env.NEXT_PUBLIC_R2_PUBLIC_BASE_URL;
+  return base ? `${base.replace(/\/$/, "")}/${audioUrl.replace(/^\//, "")}` : audioUrl;
+}
+
 export function getCharacters(clips: Clip[] = getAllClips()): string[] {
   return Array.from(new Set(clips.map((c) => c.character))).sort();
 }
