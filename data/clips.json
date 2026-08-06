@@ -27,7 +27,7 @@
     "id": "wass-yo-name-man",
     "label": "Wass Yo Name, Man?",
     "character": "Company",
-    "song": "My Shot",
+    "song": "Alexander Hamilton",
     "audioUrl": "/audio/Wass%20Yo%20Name%20Man%3F.mp3",
     "tags": ["hype"]
   },
@@ -35,7 +35,7 @@
     "id": "never-backed-down",
     "label": "Never Backed Down",
     "character": "Hamilton",
-    "song": "The Ten Duel Commandments",
+    "song": "Alexander Hamilton",
     "audioUrl": "/audio/Never%20Backed%20Down.mp3",
     "tags": ["hype"]
   },
@@ -43,7 +43,7 @@
     "id": "burr-drill",
     "label": "Burr Drill",
     "character": "Burr",
-    "song": "The Ten Duel Commandments",
+    "song": "Alexander Hamilton",
     "audioUrl": "/audio/Burr%20Drill.mp3",
     "tags": ["hype"]
   },
@@ -51,7 +51,7 @@
     "id": "me-i-loved-him",
     "label": "Me? I Loved Him.",
     "character": "Angelica",
-    "song": "Who Lives, Who Dies, Who Tells Your Story",
+    "song": "Alexander Hamilton",
     "audioUrl": "/audio/Me%3F%20I%20Loved%20Him.mp3",
     "tags": ["sad"]
   },
@@ -59,7 +59,7 @@
     "id": "me-i-trusted-him",
     "label": "Me? I Trusted Him.",
     "character": "Eliza",
-    "song": "Who Lives, Who Dies, Who Tells Your Story",
+    "song": "Alexander Hamilton",
     "audioUrl": "/audio/Me%3F%20I%20Trusted%20Him.mp3",
     "tags": ["sad"]
   },
@@ -67,7 +67,7 @@
     "id": "we-fought-with-him",
     "label": "We Fought with Him.",
     "character": "Company",
-    "song": "Who Lives, Who Dies, Who Tells Your Story",
+    "song": "Alexander Hamilton",
     "audioUrl": "/audio/We%20Fought%20with%20Him.mp3",
     "tags": ["sad"]
   },
@@ -75,7 +75,7 @@
     "id": "me-i-died-for-him",
     "label": "Me? I Died for Him.",
     "character": "Laurens",
-    "song": "Who Lives, Who Dies, Who Tells Your Story",
+    "song": "Alexander Hamilton",
     "audioUrl": "/audio/Me%20I%20Died%20for%20Him.mp3",
     "tags": ["sad"]
   },
@@ -83,7 +83,7 @@
     "id": "damn-fool-that-shot-him",
     "label": "I'm the Damn Fool That Shot Him",
     "character": "Burr",
-    "song": "The World Was Wide Enough",
+    "song": "Alexander Hamilton",
     "audioUrl": "/audio/I'm%20the%20Damn%20Fool%20That%20Shot%20Him.mp3",
     "tags": ["sad", "iconic"]
   }
