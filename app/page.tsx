@@ -32,12 +32,13 @@ export default function Home() {
 
   return (
     <main className="flex flex-1 flex-col gap-6 bg-[var(--color-background)] px-4 py-6 sm:px-8">
-      <div className="flex items-center justify-between gap-4">
-        <div className="flex flex-col gap-1">
-          <h1 className="text-3xl font-semibold">NonStop</h1>
-          <p className="text-sm opacity-70">Testing</p>
+      <div className="grid grid-cols-3 min-w-full gap-4">
+        <div className="flex"></div>
+        <div className="flex flex-col items-center gap-1">
+          <h1 className="text-4xl">NonStop</h1>
+          <p className="text-xs text-border font-black">The Room Where It Happens</p>
         </div>
-        <StopAllButton />
+          <div className="flex items-center justify-end"><StopAllButton /></div>
       </div>
       <FavoritesRow clips={allClips} />
       <SearchBar value={query} onChange={setQuery} />

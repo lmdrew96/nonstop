@@ -4,8 +4,8 @@
 :root {
   /* Hamilton-era palette (palette16.jpg, credit palettepoint.com) */
   --background: #082235; /* Petroleum */
-  --foreground: #ebe7d9; /* Dried Coconut — text on background */
-  --surface: #998977; /* Curio Brown — card/button surface */
+  --foreground: #9596bc; /* Dried Coconut — text on background */
+  --surface: #C8B6A2; /* Curio Brown — card/button surface */
   --surface-foreground: #082235; /* text on surface, kept dark for contrast */
   --border: #708377; /* Intimate Journal */
   --accent: #bb853e; /* Amber Essence — buttons, now-playing glow, favorites */

@@ -70,7 +70,7 @@ export function CategoryTabs({
 }
 
 function tabClass(active: boolean): string {
-  return `flex min-h-11 items-center rounded-full px-4 text-sm font-medium transition-colors ${
+  return `flex min-h-11 items-center rounded-full px-4 text-xs font-medium transition-colors ${
     active
       ? "bg-[var(--color-accent-secondary)] text-[var(--color-foreground)]"
       : "border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-surface-foreground)] hover:border-[var(--color-accent-secondary)]"

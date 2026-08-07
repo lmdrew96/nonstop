@@ -19,7 +19,7 @@ export function StopAllButton() {
     <button
       type="button"
       onClick={stopAllClips}
-      className="flex min-h-11 items-center gap-2 rounded-full bg-[var(--color-accent)] px-4 text-sm font-medium text-[var(--color-accent-foreground)]"
+      className="flex max-h-11 flex-col rounded-full items-center justify-center px-4 bg-(--color-accent) text-sm font-medium text-(--color-accent-foreground)"
     >
       <StopIcon />
       Stop all ({playingCount})
