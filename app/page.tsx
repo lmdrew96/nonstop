@@ -36,7 +36,7 @@ export default function Home() {
         <div className="flex"></div>
         <div className="flex flex-col items-center gap-1">
           <h1 className="text-4xl">NonStop</h1>
-          <p className="text-xs text-border font-black">The Room Where It Happens</p>
+          <p className="text-xs text-border font-black whitespace-nowrap">The Room Where It Happens</p>
         </div>
           <div className="flex items-center justify-end"><StopAllButton /></div>
       </div>

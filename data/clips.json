@@ -519,5 +519,166 @@
     "tags": [
       "empowering"
     ]
+  },
+  {
+    "id": "burr-you-disgust-me-ah-so-you-ve-discussed-me",
+    "label": "Burr, You **Disgust** Me. Ah, So You've Discussed Me!",
+    "character": [
+      "Angelica",
+      "Burr"
+    ],
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Burr%2C%20You%20Disgust%20Me.%20Ah%2C%20So%20You've%20Discussed%20Me!.mp3",
+    "tags": [
+      "ew",
+      "iconic",
+      "funny",
+      "lol"
+    ]
+  },
+  {
+    "id": "eliza",
+    "label": "Eliza!",
+    "character": "Eliza",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Eliza!.mp3",
+    "tags": [
+      "name"
+    ]
+  },
+  {
+    "id": "angelica",
+    "label": "Angelica!",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Angelica!.mp3",
+    "tags": [
+      "iconic",
+      "name"
+    ]
+  },
+  {
+    "id": "and-when-i-meet-thomas-jefferson-imma-compel-him-to-include-women-in-the-sequel-work",
+    "label": "And When I Meet Thomas Jefferson, Imma Compel Him to Include Women in the Sequel! *Work!*",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "And%20When%20I%20Meet%20Thomas%20Jefferson%2C%20Imma%20Compel%20Him%20to%20Include%20Women%20in%20the%20Sequel!%20Work!.mp3",
+    "tags": [
+      "iconic",
+      "work"
+    ]
+  },
+  {
+    "id": "so-men-say-that-i-m-intense-or-i-m-insane",
+    "label": "So Men Say That I'm Intense or I'm Insane",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "So%20Men%20Say%20That%20I'm%20Intense%20or%20I'm%20Insane.mp3",
+    "tags": [
+      "iconic",
+      "work"
+    ]
+  },
+  {
+    "id": "i-m-looking-for-a-mind-at-work",
+    "label": "I'm Looking for a Mind at Work",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "I'm%20Looking%20for%20a%20Mind%20at%20Work.mp3",
+    "tags": [
+      "iconic",
+      "work"
+    ]
+  },
+  {
+    "id": "woah-oah-oah-work",
+    "label": "Woah-oah-oah! *Work!*",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Woah-oah-oah!%20Work!.mp3",
+    "tags": [
+      "run"
+    ]
+  },
+  {
+    "id": "and-peggy",
+    "label": "*And Peggy!*",
+    "character": "Peggy",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "And%20Peggy!.mp3",
+    "tags": [
+      "iconic",
+      "name"
+    ]
+  },
+  {
+    "id": "angelica-peggy-eliza-work",
+    "label": "Angelica! Peggy! Eliza! *Work!*",
+    "character": [
+      "Angelica",
+      "Eliza",
+      "Peggy"
+    ],
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Angelica!%20Peggy!%20Eliza!%20Work!.mp3",
+    "tags": [
+      "iconic",
+      "work",
+      "trio"
+    ]
+  },
+  {
+    "id": "work-work",
+    "label": "*Work! Work!*",
+    "character": "Company",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Work!%20Work!.mp3",
+    "tags": [
+      "iconic",
+      "chorus"
+    ]
+  },
+  {
+    "id": "you-want-a-revolution-i-want-a-revelation",
+    "label": "You Want a Revolution, I Want a *Revelation!*",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "You%20Want%20a%20Revolution%2C%20I%20Want%20a%20Revelation!.mp3",
+    "tags": [
+      "iconic",
+      "work"
+    ]
+  },
+  {
+    "id": "i-been-reading-common-sense-by-thomas-paine",
+    "label": "I Been Reading *'Common Sense'* by Thomas Paine",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "I%20Been%20Reading%20'Common%20Sense'%20by%20Thomas%20Paine.mp3",
+    "tags": [
+      "iconic",
+      "work"
+    ]
+  },
+  {
+    "id": "i-m-a-trust-fund-baby-you-can-trust-me",
+    "label": "I'm a Trust Fund, Baby. You Can Trust Me.",
+    "character": "Burr",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "I'm%20a%20Trust%20Fund%2C%20Baby.%20You%20Can%20Trust%20Me..mp3",
+    "tags": [
+      "ew",
+      "men"
+    ]
+  },
+  {
+    "id": "work",
+    "label": "**Work!**",
+    "character": "Company",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Work!.mp3",
+    "tags": [
+      "iconic"
+    ]
   }
 ]
