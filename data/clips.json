@@ -12,6 +12,18 @@
     ]
   },
   {
+    "id": "a-toast-to-the-groom",
+    "label": "A Toast to the Groom!",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "A%20Toast%20to%20the%20Groom!.mp3",
+    "tags": [
+      "wedding",
+      "maid of honor",
+      "happy"
+    ]
+  },
+  {
     "id": "alexander-hamilton",
     "label": "Alexander Hamilton.",
     "character": "Hamilton",
@@ -20,6 +32,16 @@
     "tags": [
       "iconic",
       "opener"
+    ]
+  },
+  {
+    "id": "alexander-hamilton-2",
+    "label": "Alexander Hamilton.",
+    "character": "Hamilton",
+    "song": "Satisfied",
+    "audioUrl": "Alexander%20Hamilton..mp3",
+    "tags": [
+      "name"
     ]
   },
   {
@@ -34,6 +56,18 @@
     ]
   },
   {
+    "id": "alright-alright-that-s-what-i-m-talkin-about",
+    "label": "Alright, Alright! That's What I'm Talkin' About!",
+    "character": "Laurens",
+    "song": "Satisfied",
+    "audioUrl": "Alright%2C%20Alright!%20That's%20What%20I'm%20Talkin'%20About!.mp3",
+    "tags": [
+      "loud mouth",
+      "wedding",
+      "celebration"
+    ]
+  },
+  {
     "id": "anarchy",
     "label": "*Anarchy!*",
     "character": "Lafayette",
@@ -43,6 +77,17 @@
       "funny",
       "french",
       "accent"
+    ]
+  },
+  {
+    "id": "and-alexander-is-penniless",
+    "label": "And Alexander Is Penniless.",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "And%20Alexander%20Is%20Penniless..mp3",
+    "tags": [
+      "damn",
+      "get him"
     ]
   },
   {
@@ -188,6 +233,28 @@
     ]
   },
   {
+    "id": "by-all-means-lead-the-way",
+    "label": "By All Means, Lead the Way",
+    "character": "Hamilton",
+    "song": "Satisfied",
+    "audioUrl": "By%20All%20Means%2C%20Lead%20the%20Way.mp3",
+    "tags": [
+      "calm down",
+      "intrigued"
+    ]
+  },
+  {
+    "id": "congress-writes-george-attack-the-british-forces",
+    "label": "Congress Writes: George! Attack the British Forces!",
+    "character": "Hamilton",
+    "song": "Stay Alive",
+    "audioUrl": "Congress%20Writes%3A%20George!%20Attack%20the%20British%20Forces!.mp3",
+    "tags": [
+      "inconsiderate",
+      "bureaucracy"
+    ]
+  },
+  {
     "id": "cuz-i-will-pow-chicka-brrrap-these-cops-til-i-m-free",
     "label": "Cuz I Will **Pow Chicka-Brrrap** These Cops Til I'm Free!",
     "character": "Laurens",
@@ -197,6 +264,22 @@
       "iconic",
       "fuck 12",
       "okay john"
+    ]
+  },
+  {
+    "id": "cuz-if-the-tomcat-can-get-married-there-s-hope-for-our-ass-after-all",
+    "label": "Cuz If the Tomcat Can Get Married... There's Hope for Our Ass After All!",
+    "character": [
+      "Laurens",
+      "Mulligan",
+      "Lafayette"
+    ],
+    "song": "The Story of Tonight",
+    "audioUrl": "Cuz%20If%20the%20Tomcat%20Can%20Get%20Married...%20There's%20Hope%20for%20Our%20Ass%20After%20All!.mp3",
+    "tags": [
+      "roast",
+      "trio",
+      "harmony"
     ]
   },
   {
@@ -218,6 +301,16 @@
     "tags": [
       "sad",
       "iconic"
+    ]
+  },
+  {
+    "id": "down-for-the-count-and-i-m-drownin-in-em",
+    "label": "Down for the Count and I'm Drownin' In 'em",
+    "character": "Eliza",
+    "song": "Helpless",
+    "audioUrl": "Down%20for%20the%20Count%20and%20I'm%20Drownin'%20In%20'em.mp3",
+    "tags": [
+      "love"
     ]
   },
   {
@@ -264,6 +357,41 @@
     ]
   },
   {
+    "id": "everyone-attack-retreat-attack-retreat",
+    "label": "Everyone Attack! Retreat! Attack! Retreat!",
+    "character": [
+      "Washington",
+      "Lee"
+    ],
+    "song": "Stay Alive",
+    "audioUrl": "Everyone%20Attack!%20Retreat!%20Attack!%20Retreat!.mp3",
+    "tags": [
+      "bitchmade"
+    ]
+  },
+  {
+    "id": "ha",
+    "label": "Ha!",
+    "character": "Eliza",
+    "song": "Helpless",
+    "audioUrl": "Ha!.mp3",
+    "tags": [
+      "laugh",
+      "Link"
+    ]
+  },
+  {
+    "id": "ha-that-doesn-t-mean-i-want-him-any-less",
+    "label": "Ha! That Doesn't Mean I Want Him Any Less.",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "Ha!%20That%20Doesn't%20Mean%20I%20Want%20Him%20Any%20Less..mp3",
+    "tags": [
+      "you crazy angelica",
+      "love"
+    ]
+  },
+  {
     "id": "have-another-shot",
     "label": "Have Another **Shot!**",
     "character": [
@@ -285,6 +413,32 @@
     "tags": [
       "funny",
       "iconic"
+    ]
+  },
+  {
+    "id": "he-s-penniless-he-s-flying-by-the-seat-of-his-pants",
+    "label": "He's Penniless. He's Flying by the Seat of His Pants!",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "He's%20Penniless.%20He's%20Flying%20by%20the%20Seat%20of%20His%20Pants!.mp3",
+    "tags": [
+      "lol",
+      "get him"
+    ]
+  },
+  {
+    "id": "he-shits-the-bed-at-the-battle-of-monmouth",
+    "label": "He Shits the Bed at the Battle of Monmouth!",
+    "character": [
+      "Hamilton",
+      "Laurens",
+      "Lafayette"
+    ],
+    "song": "Stay Alive",
+    "audioUrl": "He%20Shits%20the%20Bed%20at%20the%20Battle%20of%20Monmouth!.mp3",
+    "tags": [
+      "lee sucks",
+      "bitchmade"
     ]
   },
   {
@@ -338,6 +492,19 @@
     "tags": [
       "military",
       "iconic"
+    ]
+  },
+  {
+    "id": "hit-em-quick-get-out-fast-chick-a-blaow",
+    "label": "Hit 'em Quick. Get Out Fast. Chick-a-Blaow!",
+    "character": [
+      "Washington",
+      "Hamilton"
+    ],
+    "song": "Stay Alive",
+    "audioUrl": "Hit%20'em%20Quick.%20Get%20Out%20Fast.%20Chick-a-Blaow!.mp3",
+    "tags": [
+      "war"
     ]
   },
   {
@@ -405,6 +572,39 @@
     ]
   },
   {
+    "id": "i-know-my-sister-like-i-know-my-own-mind",
+    "label": "I Know My Sister Like I Know My Own Mind.",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "I%20Know%20My%20Sister%20Like%20I%20Know%20My%20Own%20Mind..mp3",
+    "tags": [
+      "trust",
+      "kind"
+    ]
+  },
+  {
+    "id": "i-m-a-general-wheee",
+    "label": "I'm a General! Wheee!",
+    "character": "Lee",
+    "song": "Stay Alive",
+    "audioUrl": "I'm%20a%20General!%20Wheee!.mp3",
+    "tags": [
+      "fucking idiot",
+      "lee sucks"
+    ]
+  },
+  {
+    "id": "i-m-a-girl-in-a-world-in-which-my-only-job-is-to-marry-rich",
+    "label": "I'm a Girl in a World in Which My Only Job is to Marry Rich.",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "I'm%20a%20Girl%20in%20a%20World%20in%20Which%20My%20Only%20Job%20is%20to%20Marry%20Rich..mp3",
+    "tags": [
+      "misogyny",
+      "poor angelica"
+    ]
+  },
+  {
     "id": "i-m-a-trust-fund-baby-you-can-trust-me",
     "label": "I'm a Trust Fund, Baby. You Can Trust Me.",
     "character": "Burr",
@@ -413,6 +613,16 @@
     "tags": [
       "ew",
       "men"
+    ]
+  },
+  {
+    "id": "i-m-about-to-change-your-life",
+    "label": "I'm About to Change Your Life!",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "I'm%20About%20to%20Change%20Your%20Life!.mp3",
+    "tags": [
+      "talking"
     ]
   },
   {
@@ -436,6 +646,17 @@
       "funny",
       "iconic",
       "awkward"
+    ]
+  },
+  {
+    "id": "i-m-just-sayin-if-you-really-loved-me-you-would-share-him",
+    "label": "I'm Just Sayin' If You Really Loved Me, You Would Share Him",
+    "character": "Angelica",
+    "song": "Helpless",
+    "audioUrl": "I'm%20Just%20Sayin'%20If%20You%20Really%20Loved%20Me%2C%20You%20Would%20Share%20Him.mp3",
+    "tags": [
+      "you crazy angelica",
+      "calm down"
     ]
   },
   {
@@ -472,6 +693,17 @@
     ]
   },
   {
+    "id": "i-shoot-back-we-have-resorted-to-eating-our-horses",
+    "label": "I Shoot Back: We Have Resorted to Eating Our Horses.",
+    "character": "Hamilton",
+    "song": "Stay Alive",
+    "audioUrl": "I%20Shoot%20Back%3A%20We%20Have%20Resorted%20to%20Eating%20Our%20Horses..mp3",
+    "tags": [
+      "damn",
+      "dark"
+    ]
+  },
+  {
     "id": "i-will-kill-your-friends-and-family",
     "label": "I Will... *Kill Your Friends and Family...*",
     "character": "King George",
@@ -500,6 +732,57 @@
     ]
   },
   {
+    "id": "if-it-takes-fighting-a-war-for-us-to-meet-it-will-have-been-worth-it",
+    "label": "If It Takes Fighting a War for Us to Meet, It Will Have Been Worth It",
+    "character": "Hamilton",
+    "song": "Satisfied",
+    "audioUrl": "If%20It%20Takes%20Fighting%20a%20War%20for%20Us%20to%20Meet%2C%20It%20Will%20Have%20Been%20Worth%20It.mp3",
+    "tags": [
+      "love",
+      "smooth"
+    ]
+  },
+  {
+    "id": "in-new-york-you-can-be-a-new-helpless-man",
+    "label": "In New York You Can Be a New (Helpless!) Man!",
+    "character": [
+      "Femmes",
+      "Eliza"
+    ],
+    "song": "Helpless",
+    "audioUrl": "In%20New%20York%20You%20Can%20Be%20a%20New%20(Helpless!)%20Man!.mp3",
+    "tags": [
+      "love",
+      "harmony"
+    ]
+  },
+  {
+    "id": "in-new-york-you-can-be-a-new-man",
+    "label": "In New York You Can Be a New Man!",
+    "character": [
+      "Femmes",
+      "Eliza"
+    ],
+    "song": "Helpless",
+    "audioUrl": "In%20New%20York%20You%20Can%20Be%20a%20New%20Man!.mp3",
+    "tags": [
+      "harmony"
+    ]
+  },
+  {
+    "id": "in-new-york-you-can-be-a-new-man-2",
+    "label": "In New York You Can Be a New Man.",
+    "character": [
+      "Eliza",
+      "Femmes"
+    ],
+    "song": "Helpless",
+    "audioUrl": "In%20New%20York%20You%20Can%20Be%20a%20New%20Man..mp3",
+    "tags": [
+      "harmony"
+    ]
+  },
+  {
     "id": "is-he-in-jersey",
     "label": "Is He in Jersey?",
     "character": "Hamilton",
@@ -509,6 +792,17 @@
       "iconic",
       "lol",
       "duel"
+    ]
+  },
+  {
+    "id": "it-s-ben-franklin-with-a-key-and-a-kite-you-see-it-right",
+    "label": "It's Ben Franklin with a Key and a Kite. You see it, right?",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "It's%20Ben%20Franklin%20with%20a%20Key%20and%20a%20Kite.%20You%20see%20it%2C%20right%3F.mp3",
+    "tags": [
+      "witty",
+      "get it"
     ]
   },
   {
@@ -547,6 +841,28 @@
     ]
   },
   {
+    "id": "laughin-at-my-sister-cuz-she-wants-to-form-a-harem",
+    "label": "Laughin' at My Sister Cuz She Wants to Form a Harem",
+    "character": "Eliza",
+    "song": "Helpless",
+    "audioUrl": "Laughin'%20at%20My%20Sister%20Cuz%20She%20Wants%20to%20Form%20a%20Harem.mp3",
+    "tags": [
+      "jesus",
+      "lol",
+      "you crazy angelica"
+    ]
+  },
+  {
+    "id": "laurens-do-not-throw-away-your-shot",
+    "label": "Laurens, Do Not Throw Away Your Shot.",
+    "character": "Hamilton",
+    "song": "Stay Alive",
+    "audioUrl": "Laurens%2C%20Do%20Not%20Throw%20Away%20Your%20Shot..mp3",
+    "tags": [
+      "serious"
+    ]
+  },
+  {
     "id": "let-s-get-this-guy-in-front-of-a-crowd",
     "label": "Let's Get This Guy in Front of a Crowd!",
     "character": "Laurens",
@@ -581,6 +897,18 @@
     "audioUrl": "Let's%20Steal%20Their%20Cannon%20and%20Shoot!.mp3",
     "tags": [
       "boom"
+    ]
+  },
+  {
+    "id": "may-you-always-be-satisfied",
+    "label": "May You Always Be Satisfied!",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "May%20You%20Always%20Be%20Satisfied!.mp3",
+    "tags": [
+      "heartbreaking",
+      "sad",
+      "belt"
     ]
   },
   {
@@ -625,6 +953,17 @@
     ]
   },
   {
+    "id": "my-father-has-no-sons-so-i-m-the-one-who-has-to-social-climb-for-one",
+    "label": "My Father Has No Sons, So I'm the One Who Has to Social Climb for One.",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "My%20Father%20Has%20No%20Sons%2C%20So%20I'm%20the%20One%20Who%20Has%20to%20Social%20Climb%20for%20One..mp3",
+    "tags": [
+      "get it",
+      "okay angelica"
+    ]
+  },
+  {
     "id": "my-name-is-alexander-hamilton",
     "label": "My Name is Alexander Hamilton.",
     "character": "Hamilton",
@@ -633,6 +972,17 @@
     "tags": [
       "iconic",
       "opener"
+    ]
+  },
+  {
+    "id": "my-name-is-angelica-schuyler",
+    "label": "My Name Is Angelica Schuyler.",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "My%20Name%20Is%20Angelica%20Schuyler..mp3",
+    "tags": [
+      "name",
+      "introduction"
     ]
   },
   {
@@ -645,6 +995,17 @@
       "iconic",
       "opener",
       "intro"
+    ]
+  },
+  {
+    "id": "nice-going-angelica-he-was-right-you-will-never-be-satisfied",
+    "label": "Nice Going Angelica! He Was Right, You Will Never Be Satisfied.",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "Nice%20Going%20Angelica!%20He%20Was%20Right%2C%20You%20Will%20Never%20Be%20Satisfied..mp3",
+    "tags": [
+      "ugh",
+      "heartbreaking"
     ]
   },
   {
@@ -671,6 +1032,17 @@
     ]
   },
   {
+    "id": "oh-shit",
+    "label": "*Oh Shit...*",
+    "character": "Hamilton",
+    "song": "The Story of Tonight",
+    "audioUrl": "Oh%20Shit..mp3",
+    "tags": [
+      "lol",
+      "real"
+    ]
+  },
+  {
     "id": "oh-well-sure-sir",
     "label": "Oh! Well, Sure, Sir!",
     "character": "Hamilton",
@@ -679,6 +1051,16 @@
     "tags": [
       "iconic",
       "awkward"
+    ]
+  },
+  {
+    "id": "one-week-later-i-m-writin-a-letter-nightly-now-my-life-gets-better-every-letter-that-you-write-me",
+    "label": "One Week Later, I'm Writin' a Letter Nightly. Now My Life Gets Better Every Letter that You Write Me",
+    "character": "Eliza",
+    "song": "Helpless",
+    "audioUrl": "One%20Week%20Later%2C%20I'm%20Writin'%20a%20Letter%20Nightly.%20Now%20My%20Life%20Gets%20Better%20Every%20Letter%20that%20You%20Write%20Me.mp3",
+    "tags": [
+      "love"
     ]
   },
   {
@@ -708,6 +1090,16 @@
     ]
   },
   {
+    "id": "oooh-i-do-i-do-i-do-i-dooo",
+    "label": "Oooh! I do! I do! I do! I dooo!",
+    "character": "Eliza",
+    "song": "Helpless",
+    "audioUrl": "Oooh!%20I%20do!%20I%20do!%20I%20do!%20I%20dooo!.mp3",
+    "tags": [
+      "love"
+    ]
+  },
+  {
     "id": "oui-oui-mon-ami-je-m-appelle-lafayette",
     "label": "*Oui, Oui, Mon Ami. Je M'Appelle Lafayette*",
     "character": "Lafayette",
@@ -720,6 +1112,19 @@
     ]
   },
   {
+    "id": "outrun-outlast",
+    "label": "Outrun. Outlast.",
+    "character": [
+      "Washington",
+      "Hamilton"
+    ],
+    "song": "Stay Alive",
+    "audioUrl": "Outrun.%20Outlast..mp3",
+    "tags": [
+      "war"
+    ]
+  },
+  {
     "id": "pardon-me-are-you-aaron-burr-sir",
     "label": "Pardon Me, Are You Aaron Burr, Sir?",
     "character": "Hamilton",
@@ -728,6 +1133,22 @@
     "tags": [
       "iconic",
       "question"
+    ]
+  },
+  {
+    "id": "raise-a-glass-to-freedom-ayyy",
+    "label": "Raise a Glass to Freedom! Ayyy!",
+    "character": [
+      "Lafayette",
+      "Laurens",
+      "Mulligan"
+    ],
+    "song": "The Story of Tonight",
+    "audioUrl": "Raise%20a%20Glass%20to%20Freedom!%20Ayyy!.mp3",
+    "tags": [
+      "celebration",
+      "drunk",
+      "trio"
     ]
   },
   {
@@ -822,6 +1243,16 @@
     ]
   },
   {
+    "id": "so-i-m-the-oldest-and-the-wittiest-and-the-gossip-in-new-york-city-is-insidious",
+    "label": "So I'm the Oldest and the Wittiest and the Gossip in New York City Is Insidious.",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "So%20I'm%20the%20Oldest%20and%20the%20Wittiest%20and%20the%20Gossip%20in%20New%20York%20City%20Is%20Insidious..mp3",
+    "tags": [
+      "get it"
+    ]
+  },
+  {
     "id": "so-men-say-that-i-m-intense-or-i-m-insane",
     "label": "So Men Say That I'm Intense or I'm Insane",
     "character": "Angelica",
@@ -830,6 +1261,16 @@
     "tags": [
       "iconic",
       "work"
+    ]
+  },
+  {
+    "id": "stay-alive",
+    "label": "Stay Alive",
+    "character": "Eliza",
+    "song": "Stay Alive",
+    "audioUrl": "Stay%20Alive.mp3",
+    "tags": [
+      "haunting"
     ]
   },
   {
@@ -877,6 +1318,17 @@
     ]
   },
   {
+    "id": "the-best-thing-he-can-do-for-the-revolution-is-turn-and-go-back-to-plantin-tobacco-at-mt-vernon",
+    "label": "The Best Thing He Can Do for the Revolution Is Turn and Go Back to Plantin' Tobacco at Mt. Vernon!",
+    "character": "Lee",
+    "song": "Stay Alive",
+    "audioUrl": "The%20Best%20Thing%20He%20Can%20Do%20for%20the%20Revolution%20Is%20Turn%20and%20Go%20Back%20to%20Plantin'%20Tobacco%20at%20Mt.%20Vernon!.mp3",
+    "tags": [
+      "mad",
+      "talkin shit"
+    ]
+  },
+  {
     "id": "the-moment-you-ve-been-waiting-for",
     "label": "The Moment You've Been Waiting For!",
     "character": "Burr",
@@ -920,6 +1372,68 @@
     ]
   },
   {
+    "id": "to-the-bride",
+    "label": "To the Bride!",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "To%20the%20Bride!.mp3",
+    "tags": [
+      "wedding",
+      "maid of honor",
+      "happy",
+      "toast"
+    ]
+  },
+  {
+    "id": "to-the-bride-2",
+    "label": "To the Bride!!",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "To%20the%20Bride!!.mp3",
+    "tags": [
+      "wedding",
+      "maid of honor",
+      "heartbreaking",
+      "sad"
+    ]
+  },
+  {
+    "id": "to-the-groom",
+    "label": "To the Groom!!",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "To%20the%20Groom!!.mp3",
+    "tags": [
+      "wedding",
+      "maid of honor",
+      "heartbreaking",
+      "sad"
+    ]
+  },
+  {
+    "id": "to-the-revolution",
+    "label": "To the Revolution!",
+    "character": "Company",
+    "song": "Satisfied",
+    "audioUrl": "To%20the%20Revolution!.mp3",
+    "tags": [
+      "rallying cry",
+      "huzzah"
+    ]
+  },
+  {
+    "id": "to-your-union",
+    "label": "To Your Union!",
+    "character": "Angelica",
+    "song": "Satisfied",
+    "audioUrl": "To%20Your%20Union!.mp3",
+    "tags": [
+      "run",
+      "okay angelica",
+      "get it"
+    ]
+  },
+  {
     "id": "wait-til-i-sally-in-on-a-stallion-with-the-first-black-battalion",
     "label": "Wait Til I Sally in on a Stallion with the First **Black** Battalion!",
     "character": "Laurens",
@@ -928,6 +1442,17 @@
     "tags": [
       "iconic",
       "okay john"
+    ]
+  },
+  {
+    "id": "washington-cannot-be-left-alone-to-his-devices",
+    "label": "Washington Cannot Be Left Alone to His Devices!",
+    "character": "Lee",
+    "song": "Stay Alive",
+    "audioUrl": "Washington%20Cannot%20Be%20Left%20Alone%20to%20His%20Devices!.mp3",
+    "tags": [
+      "talking shit",
+      "bitchmade"
     ]
   },
   {
@@ -965,6 +1490,61 @@
       "sad",
       "double entendre",
       "proud"
+    ]
+  },
+  {
+    "id": "we-re-gonna-fly-a-lot-of-flags-half-mast-raise-a-glass",
+    "label": "We're Gonna Fly a Lot of Flags Half-mast. Raise a Glass!",
+    "character": [
+      "Washington",
+      "Lafayette",
+      "Laurens",
+      "Hamilton"
+    ],
+    "song": "Stay Alive",
+    "audioUrl": "We're%20Gonna%20Fly%20a%20Lot%20of%20Flags%20Half-mast.%20Raise%20a%20Glass!.mp3",
+    "tags": [
+      "war"
+    ]
+  },
+  {
+    "id": "well-i-heard-ya-got-a-special-someone-on-the-side-burr-what-are-you-tryna-hide-burr",
+    "label": "Well I Heard Ya Got a Special Someone on the Side, Burr. What Are You Tryna Hide, Burr?",
+    "character": [
+      "Laurens",
+      "Hamilton"
+    ],
+    "song": "The Story of Tonight",
+    "audioUrl": "Well%20I%20Heard%20Ya%20Got%20a%20Special%20Someone%20on%20the%20Side%2C%20Burr.%20What%20Are%20You%20Tryna%20Hide%2C%20Burr%3F.mp3",
+    "tags": [
+      "lmfao",
+      "secrets",
+      "iconic"
+    ]
+  },
+  {
+    "id": "well-if-it-isn-t-aaron-burr",
+    "label": "Well! If It Isn't Aaron Burr!",
+    "character": "Hamilton",
+    "song": "The Story of Tonight",
+    "audioUrl": "Well!%20If%20It%20Isn't%20Aaron%20Burr!.mp3",
+    "tags": [
+      "what is with this guy",
+      "calm down alexander"
+    ]
+  },
+  {
+    "id": "what-are-you-doing-lee-get-back-on-your-feet",
+    "label": "What Are You Doing Lee? Get Back on Your Feet!",
+    "character": [
+      "Washington",
+      "Lee"
+    ],
+    "song": "Stay Alive",
+    "audioUrl": "What%20Are%20You%20Doing%20Lee%3F%20Get%20Back%20on%20Your%20Feet!.mp3",
+    "tags": [
+      "bitchmade",
+      "get him"
     ]
   },
   {
@@ -1061,6 +1641,16 @@
     "tags": [
       "drunk",
       "loud"
+    ]
+  },
+  {
+    "id": "you-are-the-worst-burr",
+    "label": "You Are the Worst, Burr.",
+    "character": "Lafayette",
+    "song": "The Story of Tonight",
+    "audioUrl": "You%20Are%20the%20Worst%2C%20Burr..mp3",
+    "tags": [
+      "lol"
     ]
   },
   {

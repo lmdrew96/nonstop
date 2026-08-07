@@ -1,13 +1,14 @@
 {
   "name": "nonstop-soundboard",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "clips:sync": "node scripts/sync-clips.mjs"
+    "clips:sync": "node scripts/sync-clips.mjs",
+    "clips:sort": "node scripts/sort-clips.mjs"
   },
   "dependencies": {
     "fuse.js": "^7.5.0",
