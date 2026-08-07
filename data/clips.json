@@ -385,5 +385,139 @@
       "fuck 12",
       "okay john"
     ]
+  },
+  {
+    "id": "tell-your-brother-that-he-s-gotta-rise-up",
+    "label": "Tell Your Brother That He's Gotta Rise Up!",
+    "character": "Laurens",
+    "song": "My Shot",
+    "audioUrl": "Tell%20Your%20Brother%20That%20He's%20Gotta%20Rise%20Up.mp3",
+    "tags": [
+      "empowering"
+    ]
+  },
+  {
+    "id": "tell-your-sister-that-she-s-gotta-rise-up",
+    "label": "Tell Your Sister That She's Gotta Rise Up!",
+    "character": "Laurens",
+    "song": "My Shot",
+    "audioUrl": "Tell%20Your%20Sister%20That%20She's%20Gotta%20Rise%20Up!.mp3",
+    "tags": [
+      "empowering"
+    ]
+  },
+  {
+    "id": "when-are-these-colonies-gonna-rise-up-rise-up",
+    "label": "When Are These Colonies Gonna Rise Up? Rise Up!",
+    "character": "Company",
+    "song": "My Shot",
+    "audioUrl": "When%20Are%20These%20Colonies%20Gonna%20Rise%20Up%3F%20Rise%20Up!.mp3",
+    "tags": [
+      "empowering"
+    ]
+  },
+  {
+    "id": "i-am-not-throwin-away-my-shot",
+    "label": "I Am Not Throwin Away My Shot!",
+    "character": "Hamilton",
+    "song": "My Shot",
+    "audioUrl": "I%20Am%20Not%20Throwin%20Away%20My%20Shot.mp3",
+    "tags": [
+      "iconic"
+    ]
+  },
+  {
+    "id": "it-s-time-to-take-a-shot",
+    "label": "It's Time to Take a **Shot!**",
+    "character": [
+      "Hamilton",
+      "Laurens",
+      "Lafayette",
+      "Mulligan"
+    ],
+    "song": "My Shot",
+    "audioUrl": "It's%20Time%20to%20Take%20a%20Shot!.mp3",
+    "tags": [
+      "iconic"
+    ]
+  },
+  {
+    "id": "anarchy",
+    "label": "*Anarchy!*",
+    "character": "Lafayette",
+    "song": "My Shot",
+    "audioUrl": "Anarchy!.mp3",
+    "tags": [
+      "funny",
+      "french",
+      "accent"
+    ]
+  },
+  {
+    "id": "when-i-fight-i-make-the-other-side-panicky-with-my-shot",
+    "label": "When I Fight I Make the Other Side *Panicky* with My Shot!",
+    "character": "Lafayette",
+    "song": "My Shot",
+    "audioUrl": "When%20I%20Fight%20I%20Make%20the%20Other%20Side%20Panicky%20with%20My%20Shot!.mp3",
+    "tags": [
+      "iconic",
+      "french",
+      "accent"
+    ]
+  },
+  {
+    "id": "wait-til-i-sally-in-on-a-stallion-with-the-first-black-battalion",
+    "label": "Wait Til I Sally in on a Stallion with the First **Black** Battalion!",
+    "character": "Laurens",
+    "song": "My Shot",
+    "audioUrl": "Wait%20Til%20I%20Sally%20in%20on%20a%20Stallion%20with%20the%20First%20Black%20Battalion.mp3",
+    "tags": [
+      "iconic",
+      "okay john"
+    ]
+  },
+  {
+    "id": "have-another-shot",
+    "label": "Have Another **Shot!**",
+    "character": [
+      "Hamilton",
+      "Laurens",
+      "Lafayette",
+      "Mulligan"
+    ],
+    "song": "My Shot",
+    "audioUrl": "Have%20Another%20Shot!.mp3",
+    "tags": []
+  },
+  {
+    "id": "let-s-get-this-guy-in-front-of-a-crowd",
+    "label": "Let's Get This Guy in Front of a Crowd!",
+    "character": "Laurens",
+    "song": "My Shot",
+    "audioUrl": "Let's%20Get%20This%20Guy%20in%20Front%20of%20a%20Crowd!.mp3",
+    "tags": [
+      "praise"
+    ]
+  },
+  {
+    "id": "i-am-not-throwin-away-mah-shot",
+    "label": "**I Am Not Throwin Away Mah Shot!**",
+    "character": "Company",
+    "song": "My Shot",
+    "audioUrl": "I%20Am%20Not%20Throwin%20Away%20Mah%20Shot!.mp3",
+    "tags": [
+      "iconic",
+      "chorus"
+    ]
+  },
+  {
+    "id": "rise-up-when-you-re-livin-on-your-knees-you-rise-up",
+    "label": "Rise Up! When You're Livin On Your Knees You Rise Up!",
+    "character": "Laurens",
+    "song": "My Shot",
+    "audioUrl": "Rise%20Up!%20When%20You're%20Livin%20On%20Your%20Knees%20You%20Rise%20Up!.mp3",
+    "tags": [
+      "empowering"
+    ]
   }
 ]
