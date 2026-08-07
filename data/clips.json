@@ -1,13 +1,14 @@
 [
   {
-    "id": "alexander-hamilton-bang",
-    "label": "**Alexander Hamilton!**",
+    "id": "1776",
+    "label": "1776",
     "character": "Company",
-    "song": "Alexander Hamilton",
-    "audioUrl": "/audio/Alexander%20Hamilton!.mp3",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "1776.mp3",
     "tags": [
       "iconic",
-      "opener"
+      "opener",
+      "intro"
     ]
   },
   {
@@ -22,24 +23,578 @@
     ]
   },
   {
-    "id": "my-name-is-alexander-hamilton",
-    "label": "My Name is Alexander Hamilton.",
-    "character": "Hamilton",
+    "id": "alexander-hamilton-bang",
+    "label": "**Alexander Hamilton!**",
+    "character": "Company",
     "song": "Alexander Hamilton",
-    "audioUrl": "/audio/My%20Name%20is%20Alexander%20Hamilton%3F.mp3",
+    "audioUrl": "/audio/Alexander%20Hamilton!.mp3",
     "tags": [
       "iconic",
       "opener"
     ]
   },
   {
-    "id": "wass-yo-name-man",
-    "label": "Wass Yo Name, Man?",
+    "id": "anarchy",
+    "label": "*Anarchy!*",
+    "character": "Lafayette",
+    "song": "My Shot",
+    "audioUrl": "Anarchy!.mp3",
+    "tags": [
+      "funny",
+      "french",
+      "accent"
+    ]
+  },
+  {
+    "id": "and-boom-goes-the-cannon-we-re-abandoning-kip-s-bay",
+    "label": "And **Boom!** Goes the Cannon! We're Abandoning Kip's Bay!",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "And%20Boom!%20Goes%20the%20Cannon!%20We're%20Abandoning%20Kip's%20Bay!.mp3",
+    "tags": [
+      "cannon"
+    ]
+  },
+  {
+    "id": "and-his-right-hand-man",
+    "label": "And His *Right Hand Man!*",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "And%20His%20Right%20Hand%20Man!.mp3",
+    "tags": [
+      "salute",
+      "iconic"
+    ]
+  },
+  {
+    "id": "and-peggy",
+    "label": "*And Peggy!*",
+    "character": "Peggy",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "And%20Peggy!.mp3",
+    "tags": [
+      "iconic",
+      "name"
+    ]
+  },
+  {
+    "id": "and-when-i-meet-thomas-jefferson-imma-compel-him-to-include-women-in-the-sequel-work",
+    "label": "And When I Meet Thomas Jefferson, Imma Compel Him to Include Women in the Sequel! *Work!*",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "And%20When%20I%20Meet%20Thomas%20Jefferson%2C%20Imma%20Compel%20Him%20to%20Include%20Women%20in%20the%20Sequel!%20Work!.mp3",
+    "tags": [
+      "iconic",
+      "work"
+    ]
+  },
+  {
+    "id": "angelica",
+    "label": "Angelica!",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Angelica!.mp3",
+    "tags": [
+      "iconic",
+      "name"
+    ]
+  },
+  {
+    "id": "angelica-peggy-eliza-work",
+    "label": "Angelica! Peggy! Eliza! *Work!*",
+    "character": [
+      "Angelica",
+      "Eliza",
+      "Peggy"
+    ],
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Angelica!%20Peggy!%20Eliza!%20Work!.mp3",
+    "tags": [
+      "iconic",
+      "work",
+      "trio"
+    ]
+  },
+  {
+    "id": "ayo-i-m-gonna-need-a-right-hand-man",
+    "label": "Ayo, I'm Gonna *Need* a Right Hand Man!",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "Ayo%2C%20I'm%20Gonna%20Need%20a%20Right%20Hand%20Man!.mp3",
+    "tags": [
+      "iconic",
+      "gunfire"
+    ]
+  },
+  {
+    "id": "boom",
+    "label": "**BOOM!!**",
+    "character": "Company",
+    "song": "Right Hand Man",
+    "audioUrl": "BOOM!!.mp3",
+    "tags": [
+      "cannon",
+      "explosion"
+    ]
+  },
+  {
+    "id": "boom-2",
+    "label": "**Boom!**",
+    "character": "Company",
+    "song": "Right Hand Man",
+    "audioUrl": "Boom!.mp3",
+    "tags": [
+      "cannon",
+      "explosion"
+    ]
+  },
+  {
+    "id": "brrrah",
+    "label": "*Brrrah!*",
+    "character": "Mulligan",
+    "song": "Right Hand Man",
+    "audioUrl": "Brrrah!.mp3",
+    "tags": [
+      "okay hercules",
+      "gunfire"
+    ]
+  },
+  {
+    "id": "brrrah-brrrah",
+    "label": "*Brrrah! Brrrah!*",
+    "character": "Mulligan",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "Brrrah!%20Brrrah!.mp3",
+    "tags": [
+      "sounds",
+      "gunfire",
+      "okay hercules"
+    ]
+  },
+  {
+    "id": "burr-you-disgust-me-ah-so-you-ve-discussed-me",
+    "label": "Burr, You **Disgust** Me. Ah, So You've *Discussed* Me!",
+    "character": [
+      "Angelica",
+      "Burr"
+    ],
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Burr%2C%20You%20Disgust%20Me.%20Ah%2C%20So%20You've%20Discussed%20Me!.mp3",
+    "tags": [
+      "ew",
+      "iconic",
+      "funny",
+      "lol"
+    ]
+  },
+  {
+    "id": "cuz-i-will-pow-chicka-brrrap-these-cops-til-i-m-free",
+    "label": "Cuz I Will **Pow Chicka-Brrrap** These Cops Til I'm Free!",
+    "character": "Laurens",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "Cuz%20I%20Will%20Pow%20Chicka-Brrrap%20These%20Cops%20Til%20I'm%20Free.mp3",
+    "tags": [
+      "iconic",
+      "fuck 12",
+      "okay john"
+    ]
+  },
+  {
+    "id": "da-da-da-da-da",
+    "label": "*Da Da Da Da Da*",
+    "character": "King George",
+    "song": "You'll Be Back",
+    "audioUrl": "Da%20Da%20Da%20Da%20Da.mp3",
+    "tags": [
+      "iconic"
+    ]
+  },
+  {
+    "id": "damn-fool-that-shot-him",
+    "label": "I'm the **Damn Fool** That Shot Him!",
     "character": "Burr",
     "song": "Alexander Hamilton",
-    "audioUrl": "/audio/Wass%20Yo%20Name%20Man%3F.mp3",
+    "audioUrl": "/audio/I'm%20the%20Damn%20Fool%20That%20Shot%20Him.mp3",
     "tags": [
-      "hype"
+      "sad",
+      "iconic"
+    ]
+  },
+  {
+    "id": "dying-is-easy-young-man-living-is-harder",
+    "label": "Dying Is Easy Young Man. Living Is **Harder**.",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "Dying%20Is%20Easy%20Young%20Man.%20Living%20Is%20Harder..mp3",
+    "tags": [
+      "stern",
+      "advice"
+    ]
+  },
+  {
+    "id": "eliza",
+    "label": "Eliza!",
+    "character": "Eliza",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "Eliza!.mp3",
+    "tags": [
+      "name"
+    ]
+  },
+  {
+    "id": "empires-fall",
+    "label": "Empires *Fall!*",
+    "character": "King George",
+    "song": "You'll Be Back",
+    "audioUrl": "Empires%20Fall!.mp3",
+    "tags": [
+      "satisfying",
+      "okay george"
+    ]
+  },
+  {
+    "id": "everybody",
+    "label": "*Everybody!*",
+    "character": "King George",
+    "song": "You'll Be Back",
+    "audioUrl": "Everybody!.mp3",
+    "tags": [
+      "lol",
+      "iconic"
+    ]
+  },
+  {
+    "id": "have-another-shot",
+    "label": "Have Another **Shot!**",
+    "character": [
+      "Hamilton",
+      "Laurens",
+      "Lafayette",
+      "Mulligan"
+    ],
+    "song": "My Shot",
+    "audioUrl": "Have%20Another%20Shot!.mp3",
+    "tags": []
+  },
+  {
+    "id": "he-looked-at-me-like-i-was-stupid-i-m-not-stupid",
+    "label": "He Looked at Me Like I Was Stupid *(I'm Not Stupid)*.",
+    "character": "Hamilton",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "He%20Looked%20at%20Me%20Like%20I%20Was%20Stupid%20(I'm%20Not%20Stupid)..mp3",
+    "tags": [
+      "funny",
+      "iconic"
+    ]
+  },
+  {
+    "id": "hear-ye-hear-ye",
+    "label": "*Hear Ye! Hear Ye!*",
+    "character": "Samuel Seabury",
+    "song": "Farmer Refuted",
+    "audioUrl": "Hear%20Ye!%20Hear%20Ye!.mp3",
+    "tags": [
+      "punk",
+      "mark",
+      "loser",
+      "town crier"
+    ]
+  },
+  {
+    "id": "here-comes-the-general",
+    "label": "Here Comes the General!",
+    "character": "Company",
+    "song": "Right Hand Man",
+    "audioUrl": "Here%20Comes%20the%20General!.mp3",
+    "tags": [
+      "military",
+      "iconic",
+      "announce"
+    ]
+  },
+  {
+    "id": "here-comes-the-general-rise-up",
+    "label": "Here Comes the General! *Rise Up!*",
+    "character": [
+      "Company",
+      "Hamilton"
+    ],
+    "song": "Right Hand Man",
+    "audioUrl": "Here%20Comes%20the%20General!%20Rise%20Up!.mp3",
+    "tags": [
+      "military",
+      "iconic"
+    ]
+  },
+  {
+    "id": "here-comes-the-general-rise-up-2",
+    "label": "Here Comes the General! **Rise Up!**",
+    "character": [
+      "Company",
+      "Hamilton"
+    ],
+    "song": "Right Hand Man",
+    "audioUrl": "Here%20Comes%20the%20General!%20RISE%20UP!!.mp3",
+    "tags": [
+      "military",
+      "iconic"
+    ]
+  },
+  {
+    "id": "how-can-i-keep-leading-when-the-people-i-m-leading-keep-retreating",
+    "label": "How Can I Keep Leading When the People I'm Leading *Keep Retreating?*",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "How%20Can%20I%20Keep%20Leading%20When%20the%20People%20I'm%20Leading%20Keep%20Retreating%3F.mp3",
+    "tags": [
+      "iconic",
+      "somebody help this man"
+    ]
+  },
+  {
+    "id": "i-admire-how-you-keep-firing-on-the-british-from-a-distance",
+    "label": "I Admire How You Keep Firing on the British from a Distance.",
+    "character": "Burr",
+    "song": "Right Hand Man",
+    "audioUrl": "I%20Admire%20How%20You%20Keep%20Firing%20on%20the%20British%20from%20a%20Distance..mp3",
+    "tags": [
+      "what a dick",
+      "wow"
+    ]
+  },
+  {
+    "id": "i-am-not-throwin-away-mah-shot",
+    "label": "**I Am Not Throwin Away Mah Shot!**",
+    "character": "Company",
+    "song": "My Shot",
+    "audioUrl": "I%20Am%20Not%20Throwin%20Away%20Mah%20Shot!.mp3",
+    "tags": [
+      "iconic",
+      "chorus"
+    ]
+  },
+  {
+    "id": "i-am-not-throwin-away-my-shot",
+    "label": "I Am Not Throwin Away My Shot!",
+    "character": "Hamilton",
+    "song": "My Shot",
+    "audioUrl": "I%20Am%20Not%20Throwin%20Away%20My%20Shot.mp3",
+    "tags": [
+      "iconic"
+    ]
+  },
+  {
+    "id": "i-been-reading-common-sense-by-thomas-paine",
+    "label": "I Been Reading *'Common Sense'* by Thomas Paine",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "I%20Been%20Reading%20'Common%20Sense'%20by%20Thomas%20Paine.mp3",
+    "tags": [
+      "iconic",
+      "work"
+    ]
+  },
+  {
+    "id": "i-cannot-be-everywhere-at-once-people",
+    "label": "I Cannot Be Everywhere At Once, People!",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "I%20Cannot%20Be%20Everywhere%20At%20Once%2C%20People!.mp3",
+    "tags": [
+      "exasperated"
+    ]
+  },
+  {
+    "id": "i-m-a-trust-fund-baby-you-can-trust-me",
+    "label": "I'm a Trust Fund, Baby. You Can Trust Me.",
+    "character": "Burr",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "I'm%20a%20Trust%20Fund%2C%20Baby.%20You%20Can%20Trust%20Me..mp3",
+    "tags": [
+      "ew",
+      "men"
+    ]
+  },
+  {
+    "id": "i-m-alexander-hamilton-i-m-at-your-service-sir",
+    "label": "I'm Alexander Hamilton. I'm at Your Service, Sir.",
+    "character": "Hamilton",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "I'm%20Alexander%20Hamilton.%20I'm%20at%20Your%20Service%2C%20Sir..mp3",
+    "tags": [
+      "iconic",
+      "introduction"
+    ]
+  },
+  {
+    "id": "i-m-getting-nervous",
+    "label": "I'm Getting Nervous",
+    "character": "Burr",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "I'm%20Getting%20Nervous.mp3",
+    "tags": [
+      "funny",
+      "iconic",
+      "awkward"
+    ]
+  },
+  {
+    "id": "i-m-looking-for-a-mind-at-work",
+    "label": "I'm Looking for a Mind at Work",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "I'm%20Looking%20for%20a%20Mind%20at%20Work.mp3",
+    "tags": [
+      "iconic",
+      "work"
+    ]
+  },
+  {
+    "id": "i-may-have-punched-him-it-s-a-blur-sir",
+    "label": "I *May* Have Punched Him. It's a Blur, Sir.",
+    "character": "Hamilton",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "I%20May%20Have%20Punched%20Him.%20It's%20a%20Blur%2C%20Sir..mp3",
+    "tags": [
+      "funny",
+      "iconic"
+    ]
+  },
+  {
+    "id": "i-scream-in-the-face-of-this-mass-mutiny",
+    "label": "I Scream in the Face of this **Mass Mutiny!**",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "I%20Scream%20in%20the%20Face%20of%20this%20Mass%20Mutiny!.mp3",
+    "tags": [
+      "okay george",
+      "get it"
+    ]
+  },
+  {
+    "id": "i-will-kill-your-friends-and-family",
+    "label": "I Will... *Kill Your Friends and Family...*",
+    "character": "King George",
+    "song": "You'll Be Back",
+    "audioUrl": "I%20Will%20Kill%20Your%20Friends%20and%20Family....mp3",
+    "tags": [
+      "crazy",
+      "psycho",
+      "insane",
+      "threat",
+      "violence"
+    ]
+  },
+  {
+    "id": "i-will-send-a-fully-armed-battalion-to-remind-you-of-my-love",
+    "label": "I Will Send a **Fully Armed Battalion** to Remind You of My Love",
+    "character": "King George",
+    "song": "You'll Be Back",
+    "audioUrl": "I%20Will%20Send%20a%20Fully%20Armed%20Battalion%20to%20Remind%20You%20of%20My%20Love.mp3",
+    "tags": [
+      "crazy",
+      "psycho",
+      "insane",
+      "threat",
+      "violence"
+    ]
+  },
+  {
+    "id": "is-he-in-jersey",
+    "label": "Is He in Jersey?",
+    "character": "Hamilton",
+    "song": "Farmer Refuted",
+    "audioUrl": "Is%20He%20in%20Jersey%3F.mp3",
+    "tags": [
+      "iconic",
+      "lol",
+      "duel"
+    ]
+  },
+  {
+    "id": "it-s-time-to-take-a-shot",
+    "label": "It's Time to Take a **Shot!**",
+    "character": [
+      "Hamilton",
+      "Laurens",
+      "Lafayette",
+      "Mulligan"
+    ],
+    "song": "My Shot",
+    "audioUrl": "It's%20Time%20to%20Take%20a%20Shot!.mp3",
+    "tags": [
+      "iconic"
+    ]
+  },
+  {
+    "id": "knight-takes-rook-but-look",
+    "label": "Knight Takes Rook But *Look!*",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "Knight%20Takes%20Rook%20But%20Look!.mp3",
+    "tags": [
+      "chess"
+    ]
+  },
+  {
+    "id": "ladies-and-gentlemen",
+    "label": "Ladies and Gentlemen!",
+    "character": "Burr",
+    "song": "Right Hand Man",
+    "audioUrl": "Ladies%20and%20Gentlemen!.mp3",
+    "tags": [
+      "announce"
+    ]
+  },
+  {
+    "id": "let-s-get-this-guy-in-front-of-a-crowd",
+    "label": "Let's Get This Guy in Front of a Crowd!",
+    "character": "Laurens",
+    "song": "My Shot",
+    "audioUrl": "Let's%20Get%20This%20Guy%20in%20Front%20of%20a%20Crowd!.mp3",
+    "tags": [
+      "praise"
+    ]
+  },
+  {
+    "id": "let-s-raise-a-couple-more-to-the-revolution",
+    "label": "Let's Raise a Couple More **to the Revolution!**",
+    "character": [
+      "Laurens",
+      "Lafayette",
+      "Mulligan"
+    ],
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "Let's%20Raise%20a%20Couple%20More%20to%20the%20Revolution!.mp3",
+    "tags": [
+      "trio",
+      "iconic",
+      "drinking",
+      "drunk"
+    ]
+  },
+  {
+    "id": "let-s-steal-their-cannons-and-shoot",
+    "label": "Let's Steal Their Cannons and Shoot!",
+    "character": "Hamilton",
+    "song": "Right Hand Man",
+    "audioUrl": "Let's%20Steal%20Their%20Cannon%20and%20Shoot!.mp3",
+    "tags": [
+      "boom"
+    ]
+  },
+  {
+    "id": "me-i-died-for-him",
+    "label": "Me? I Died for Him.",
+    "character": [
+      "Laurens",
+      "Philip"
+    ],
+    "song": "Alexander Hamilton",
+    "audioUrl": "/audio/Me%20I%20Died%20for%20Him.mp3",
+    "tags": [
+      "sad",
+      "proud"
     ]
   },
   {
@@ -70,162 +625,70 @@
     ]
   },
   {
-    "id": "we-fought-with-him",
-    "label": "We Fought with Him.",
-    "character": [
-      "Lafayette",
-      "Mulligan",
-      "Jefferson",
-      "Madison"
-    ],
+    "id": "my-name-is-alexander-hamilton",
+    "label": "My Name is Alexander Hamilton.",
+    "character": "Hamilton",
     "song": "Alexander Hamilton",
-    "audioUrl": "/audio/We%20Fought%20with%20Him.mp3",
-    "tags": [
-      "sad",
-      "double entendre",
-      "proud"
-    ]
-  },
-  {
-    "id": "me-i-died-for-him",
-    "label": "Me? I Died for Him.",
-    "character": [
-      "Laurens",
-      "Philip"
-    ],
-    "song": "Alexander Hamilton",
-    "audioUrl": "/audio/Me%20I%20Died%20for%20Him.mp3",
-    "tags": [
-      "sad",
-      "proud"
-    ]
-  },
-  {
-    "id": "damn-fool-that-shot-him",
-    "label": "I'm the **Damn Fool** That Shot Him!",
-    "character": "Burr",
-    "song": "Alexander Hamilton",
-    "audioUrl": "/audio/I'm%20the%20Damn%20Fool%20That%20Shot%20Him.mp3",
-    "tags": [
-      "sad",
-      "iconic"
-    ]
-  },
-  {
-    "id": "show-time",
-    "label": "Show Time!",
-    "character": [
-      "Laurens",
-      "Mulligan"
-    ],
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Show%20Time!.mp3",
-    "tags": [
-      "drunk",
-      "funny"
-    ]
-  },
-  {
-    "id": "yo-what-time-is-it",
-    "label": "Yo, What Time Is It?",
-    "character": "Laurens",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Yo%2C%20What%20Time%20Is%20It%3F.mp3",
-    "tags": [
-      "drunk",
-      "loud"
-    ]
-  },
-  {
-    "id": "smile-more",
-    "label": "Smile More",
-    "character": "Burr",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Smile%20More.mp3",
+    "audioUrl": "/audio/My%20Name%20is%20Alexander%20Hamilton%3F.mp3",
     "tags": [
       "iconic",
-      "advice"
+      "opener"
     ]
   },
   {
-    "id": "talk-less",
-    "label": "Talk. Less.",
-    "character": "Burr",
+    "id": "new-york-city",
+    "label": "New York City",
+    "character": "Company",
     "song": "Aaron Burr, Sir",
-    "audioUrl": "Talk.%20Less..mp3",
+    "audioUrl": "New%20York%20City.mp3",
     "tags": [
       "iconic",
-      "advice"
+      "opener",
+      "intro"
     ]
   },
   {
-    "id": "he-looked-at-me-like-i-was-stupid-i-m-not-stupid",
-    "label": "He Looked at Me Like I Was Stupid *(I'm Not Stupid)*.",
+    "id": "no-don-t-change-the-subject",
+    "label": "**No! Don't Change the Subject!**",
+    "character": "King George",
+    "song": "You'll Be Back",
+    "audioUrl": "No!%20Don't%20Change%20the%20Subject!.mp3",
+    "tags": [
+      "crazy",
+      "psycho",
+      "insane",
+      "so calm"
+    ]
+  },
+  {
+    "id": "oceans-rise",
+    "label": "Oceans Rise",
+    "character": "King George",
+    "song": "You'll Be Back",
+    "audioUrl": "Oceans%20Rise.mp3",
+    "tags": [
+      "satisfying"
+    ]
+  },
+  {
+    "id": "oh-well-sure-sir",
+    "label": "Oh! Well, Sure, Sir!",
     "character": "Hamilton",
     "song": "Aaron Burr, Sir",
-    "audioUrl": "He%20Looked%20at%20Me%20Like%20I%20Was%20Stupid%20(I'm%20Not%20Stupid)..mp3",
+    "audioUrl": "Oh!%20Well%2C%20Sure%2C%20Sir!.mp3",
     "tags": [
-      "funny",
-      "iconic"
-    ]
-  },
-  {
-    "id": "you-punched-the-bursar-yes",
-    "label": "You Punched the Bursar...? *Yes!*",
-    "character": [
-      "Hamilton",
-      "Burr"
-    ],
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "You%20Punched%20the%20Bursar...%3F%20Yes!.mp3",
-    "tags": [
-      "funny",
-      "iconic"
-    ]
-  },
-  {
-    "id": "i-may-have-punched-him-it-s-a-blur-sir",
-    "label": "I *May* Have Punched Him. It's a Blur, Sir.",
-    "character": "Hamilton",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "I%20May%20Have%20Punched%20Him.%20It's%20a%20Blur%2C%20Sir..mp3",
-    "tags": [
-      "funny",
-      "iconic"
-    ]
-  },
-  {
-    "id": "sir",
-    "label": "*Sir!*",
-    "character": "Hamilton",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Sir!.mp3",
-    "tags": [
-      "funny",
-      "iconic"
-    ]
-  },
-  {
-    "id": "i-m-getting-nervous",
-    "label": "I'm Getting Nervous",
-    "character": "Burr",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "I'm%20Getting%20Nervous.mp3",
-    "tags": [
-      "funny",
       "iconic",
       "awkward"
     ]
   },
   {
-    "id": "i-m-alexander-hamilton-i-m-at-your-service-sir",
-    "label": "I'm Alexander Hamilton. I'm at Your Service, Sir.",
-    "character": "Hamilton",
+    "id": "ooh-who-are-you",
+    "label": "Ooh, Who Are You?",
+    "character": "Laurens",
     "song": "Aaron Burr, Sir",
-    "audioUrl": "I'm%20Alexander%20Hamilton.%20I'm%20at%20Your%20Service%2C%20Sir..mp3",
+    "audioUrl": "Ooh%2C%20Who%20Are%20You%3F.mp3",
     "tags": [
-      "iconic",
-      "introduction"
+      "question"
     ]
   },
   {
@@ -245,14 +708,15 @@
     ]
   },
   {
-    "id": "oh-well-sure-sir",
-    "label": "Oh! Well, Sure, Sir!",
-    "character": "Hamilton",
+    "id": "oui-oui-mon-ami-je-m-appelle-lafayette",
+    "label": "*Oui, Oui, Mon Ami. Je M'Appelle Lafayette*",
+    "character": "Lafayette",
     "song": "Aaron Burr, Sir",
-    "audioUrl": "Oh!%20Well%2C%20Sure%2C%20Sir!.mp3",
+    "audioUrl": "Oui%2C%20Oui%2C%20Mon%20Ami.%20Je%20M'Appelle%20Lafayette.mp3",
     "tags": [
+      "french",
       "iconic",
-      "awkward"
+      "introduction"
     ]
   },
   {
@@ -267,86 +731,116 @@
     ]
   },
   {
-    "id": "new-york-city",
-    "label": "New York City",
-    "character": "Company",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "New%20York%20City.mp3",
+    "id": "rise-up",
+    "label": "*Rise Up!*",
+    "character": [
+      "Hamilton",
+      "Burr",
+      "Laurens",
+      "Mulligan",
+      "Lafayette"
+    ],
+    "song": "Right Hand Man",
+    "audioUrl": "Rise%20Up!.mp3",
     "tags": [
-      "iconic",
-      "opener",
-      "intro"
+      "military"
     ]
   },
   {
-    "id": "1776",
-    "label": "1776",
-    "character": "Company",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "1776.mp3",
+    "id": "rise-up-rise-up",
+    "label": "*Rise Up! Rise Up!*",
+    "character": [
+      "Hamilton",
+      "Burr",
+      "Laurens",
+      "Mulligan",
+      "Lafayette"
+    ],
+    "song": "Right Hand Man",
+    "audioUrl": "Rise%20Up!%20Rise%20Up!.mp3",
     "tags": [
-      "iconic",
-      "opener",
-      "intro"
+      "military",
+      "iconic"
     ]
   },
   {
-    "id": "who-are-you-2",
-    "label": "Who Are *You*???",
-    "character": "Lafayette",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Who%20Are%20You%3F%3F%3F.mp3",
-    "tags": [
-      "question",
-      "french"
-    ]
-  },
-  {
-    "id": "who-are-you",
-    "label": "Who Are You?",
-    "character": "Mulligan",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Who%20Are%20You%3F.mp3",
-    "tags": [
-      "question"
-    ]
-  },
-  {
-    "id": "ooh-who-are-you",
-    "label": "Ooh, Who Are You?",
+    "id": "rise-up-when-you-re-livin-on-your-knees-you-rise-up",
+    "label": "Rise Up! When You're Livin On Your Knees You Rise Up!",
     "character": "Laurens",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Ooh%2C%20Who%20Are%20You%3F.mp3",
+    "song": "My Shot",
+    "audioUrl": "Rise%20Up!%20When%20You're%20Livin%20On%20Your%20Knees%20You%20Rise%20Up!.mp3",
     "tags": [
-      "question"
+      "empowering"
     ]
   },
   {
-    "id": "let-s-raise-a-couple-more-to-the-revolution",
-    "label": "Let's Raise a Couple More **to the Revolution!**",
+    "id": "show-time",
+    "label": "Show Time!",
     "character": [
       "Laurens",
-      "Lafayette",
       "Mulligan"
     ],
     "song": "Aaron Burr, Sir",
-    "audioUrl": "Let's%20Raise%20a%20Couple%20More%20to%20the%20Revolution!.mp3",
+    "audioUrl": "Show%20Time!.mp3",
     "tags": [
-      "trio",
-      "iconic",
-      "drinking",
-      "drunk"
+      "drunk",
+      "funny"
     ]
   },
   {
-    "id": "brrrah-brrrah",
-    "label": "*Brrrah! Brrrah!*",
-    "character": "Mulligan",
+    "id": "sir",
+    "label": "*Sir!*",
+    "character": "Hamilton",
     "song": "Aaron Burr, Sir",
-    "audioUrl": "Brrrah!%20Brrrah!.mp3",
+    "audioUrl": "Sir!.mp3",
     "tags": [
-      "sounds",
-      "gunfire"
+      "funny",
+      "iconic"
+    ]
+  },
+  {
+    "id": "sir-2",
+    "label": "*Sir!!*",
+    "character": "Hamilton",
+    "song": "Right Hand Man",
+    "audioUrl": "Sir!!.mp3",
+    "tags": [
+      "le gasp",
+      "shook",
+      "audacity"
+    ]
+  },
+  {
+    "id": "smile-more",
+    "label": "Smile More",
+    "character": "Burr",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "Smile%20More.mp3",
+    "tags": [
+      "iconic",
+      "advice"
+    ]
+  },
+  {
+    "id": "so-men-say-that-i-m-intense-or-i-m-insane",
+    "label": "So Men Say That I'm Intense or I'm Insane",
+    "character": "Angelica",
+    "song": "The Schuyler Sisters",
+    "audioUrl": "So%20Men%20Say%20That%20I'm%20Intense%20or%20I'm%20Insane.mp3",
+    "tags": [
+      "iconic",
+      "work"
+    ]
+  },
+  {
+    "id": "talk-less",
+    "label": "Talk. Less.",
+    "character": "Burr",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "Talk.%20Less..mp3",
+    "tags": [
+      "iconic",
+      "advice"
     ]
   },
   {
@@ -360,30 +854,6 @@
       "iconic",
       "cuss",
       "curse"
-    ]
-  },
-  {
-    "id": "oui-oui-mon-ami-je-m-appelle-lafayette",
-    "label": "*Oui, Oui, Mon Ami. Je M'Appelle Lafayette*",
-    "character": "Lafayette",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Oui%2C%20Oui%2C%20Mon%20Ami.%20Je%20M'Appelle%20Lafayette.mp3",
-    "tags": [
-      "french",
-      "iconic",
-      "introduction"
-    ]
-  },
-  {
-    "id": "cuz-i-will-pow-chicka-brrrap-these-cops-til-i-m-free",
-    "label": "Cuz I Will **Pow Chicka-Brrrap** These Cops Til I'm Free!",
-    "character": "Laurens",
-    "song": "Aaron Burr, Sir",
-    "audioUrl": "Cuz%20I%20Will%20Pow%20Chicka-Brrrap%20These%20Cops%20Til%20I'm%20Free.mp3",
-    "tags": [
-      "iconic",
-      "fuck 12",
-      "okay john"
     ]
   },
   {
@@ -407,6 +877,97 @@
     ]
   },
   {
+    "id": "the-moment-you-ve-been-waiting-for",
+    "label": "The Moment You've Been Waiting For!",
+    "character": "Burr",
+    "song": "Right Hand Man",
+    "audioUrl": "The%20Moment%20You've%20Been%20Waiting%20For!.mp3",
+    "tags": [
+      "announce"
+    ]
+  },
+  {
+    "id": "there-s-another-ship-we-just-lost-the-southern-tip-gotta-run-to-harlem-quick-we-can-t-afford-another-slip",
+    "label": "There's Another Ship! We Just Lost the Southern Tip! Gotta Run to Harlem Quick! We Can't Afford Another Slip!",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "There's%20Another%20Ship!%20We%20Just%20Lost%20the%20Southern%20Tip!%20Gotta%20Run%20to%20Harlem%20Quick!%20We%20Can't%20Afford%20Another%20Slip!.mp3",
+    "tags": [
+      "cannon",
+      "boom"
+    ]
+  },
+  {
+    "id": "they-re-batterin-down-the-battery-check-the-damages",
+    "label": "They're Batterin' Down the Battery! Check the Damages!",
+    "character": "Hamilton",
+    "song": "Right Hand Man",
+    "audioUrl": "They're%20Batterin'%20Down%20the%20Battery!%20Check%20the%20Damages!.mp3",
+    "tags": [
+      "flow"
+    ]
+  },
+  {
+    "id": "to-remind-you-of-my-love",
+    "label": "To Remind You... of... My... Love!",
+    "character": "King George",
+    "song": "You'll Be Back",
+    "audioUrl": "To%20Remind%20You...%20of...%20My...%20Love!.mp3",
+    "tags": [
+      "crazy",
+      "psycho",
+      "insane"
+    ]
+  },
+  {
+    "id": "wait-til-i-sally-in-on-a-stallion-with-the-first-black-battalion",
+    "label": "Wait Til I Sally in on a Stallion with the First **Black** Battalion!",
+    "character": "Laurens",
+    "song": "My Shot",
+    "audioUrl": "Wait%20Til%20I%20Sally%20in%20on%20a%20Stallion%20with%20the%20First%20Black%20Battalion.mp3",
+    "tags": [
+      "iconic",
+      "okay john"
+    ]
+  },
+  {
+    "id": "wass-yo-name-man",
+    "label": "Wass Yo Name, Man?",
+    "character": "Burr",
+    "song": "Alexander Hamilton",
+    "audioUrl": "/audio/Wass%20Yo%20Name%20Man%3F.mp3",
+    "tags": [
+      "hype"
+    ]
+  },
+  {
+    "id": "we-are-outgunned-outmanned-outnumbered-outplanned",
+    "label": "We Are Outgunned, Outmanned, Outnumbered, Outplanned!",
+    "character": "Washington",
+    "song": "Right Hand Man",
+    "audioUrl": "We%20Are%20Outgunned%2C%20Outmanned%2C%20Outnumbered%2C%20Outplanned!.mp3",
+    "tags": [
+      "what"
+    ]
+  },
+  {
+    "id": "we-fought-with-him",
+    "label": "We Fought with Him.",
+    "character": [
+      "Lafayette",
+      "Mulligan",
+      "Jefferson",
+      "Madison"
+    ],
+    "song": "Alexander Hamilton",
+    "audioUrl": "/audio/We%20Fought%20with%20Him.mp3",
+    "tags": [
+      "sad",
+      "double entendre",
+      "proud"
+    ]
+  },
+  {
     "id": "when-are-these-colonies-gonna-rise-up-rise-up",
     "label": "When Are These Colonies Gonna Rise Up? Rise Up!",
     "character": "Company",
@@ -414,43 +975,6 @@
     "audioUrl": "When%20Are%20These%20Colonies%20Gonna%20Rise%20Up%3F%20Rise%20Up!.mp3",
     "tags": [
       "empowering"
-    ]
-  },
-  {
-    "id": "i-am-not-throwin-away-my-shot",
-    "label": "I Am Not Throwin Away My Shot!",
-    "character": "Hamilton",
-    "song": "My Shot",
-    "audioUrl": "I%20Am%20Not%20Throwin%20Away%20My%20Shot.mp3",
-    "tags": [
-      "iconic"
-    ]
-  },
-  {
-    "id": "it-s-time-to-take-a-shot",
-    "label": "It's Time to Take a **Shot!**",
-    "character": [
-      "Hamilton",
-      "Laurens",
-      "Lafayette",
-      "Mulligan"
-    ],
-    "song": "My Shot",
-    "audioUrl": "It's%20Time%20to%20Take%20a%20Shot!.mp3",
-    "tags": [
-      "iconic"
-    ]
-  },
-  {
-    "id": "anarchy",
-    "label": "*Anarchy!*",
-    "character": "Lafayette",
-    "song": "My Shot",
-    "audioUrl": "Anarchy!.mp3",
-    "tags": [
-      "funny",
-      "french",
-      "accent"
     ]
   },
   {
@@ -466,128 +990,35 @@
     ]
   },
   {
-    "id": "wait-til-i-sally-in-on-a-stallion-with-the-first-black-battalion",
-    "label": "Wait Til I Sally in on a Stallion with the First **Black** Battalion!",
-    "character": "Laurens",
-    "song": "My Shot",
-    "audioUrl": "Wait%20Til%20I%20Sally%20in%20on%20a%20Stallion%20with%20the%20First%20Black%20Battalion.mp3",
+    "id": "who-are-you",
+    "label": "Who Are You?",
+    "character": "Mulligan",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "Who%20Are%20You%3F.mp3",
+    "tags": [
+      "question"
+    ]
+  },
+  {
+    "id": "who-are-you-2",
+    "label": "Who Are *You*???",
+    "character": "Lafayette",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "Who%20Are%20You%3F%3F%3F.mp3",
+    "tags": [
+      "question",
+      "french"
+    ]
+  },
+  {
+    "id": "why-should-a-tiny-island-across-the-sea-regulate-the-price-of-tea",
+    "label": "Why Should a Tiny Island Across the Sea Regulate the Price of Tea?!",
+    "character": "Hamilton",
+    "song": "Farmer Refuted",
+    "audioUrl": "Why%20Should%20a%20Tiny%20Island%20Across%20the%20Sea%20Regulate%20the%20Price%20of%20Tea%3F!.mp3",
     "tags": [
       "iconic",
-      "okay john"
-    ]
-  },
-  {
-    "id": "have-another-shot",
-    "label": "Have Another **Shot!**",
-    "character": [
-      "Hamilton",
-      "Laurens",
-      "Lafayette",
-      "Mulligan"
-    ],
-    "song": "My Shot",
-    "audioUrl": "Have%20Another%20Shot!.mp3",
-    "tags": []
-  },
-  {
-    "id": "let-s-get-this-guy-in-front-of-a-crowd",
-    "label": "Let's Get This Guy in Front of a Crowd!",
-    "character": "Laurens",
-    "song": "My Shot",
-    "audioUrl": "Let's%20Get%20This%20Guy%20in%20Front%20of%20a%20Crowd!.mp3",
-    "tags": [
-      "praise"
-    ]
-  },
-  {
-    "id": "i-am-not-throwin-away-mah-shot",
-    "label": "**I Am Not Throwin Away Mah Shot!**",
-    "character": "Company",
-    "song": "My Shot",
-    "audioUrl": "I%20Am%20Not%20Throwin%20Away%20Mah%20Shot!.mp3",
-    "tags": [
-      "iconic",
-      "chorus"
-    ]
-  },
-  {
-    "id": "rise-up-when-you-re-livin-on-your-knees-you-rise-up",
-    "label": "Rise Up! When You're Livin On Your Knees You Rise Up!",
-    "character": "Laurens",
-    "song": "My Shot",
-    "audioUrl": "Rise%20Up!%20When%20You're%20Livin%20On%20Your%20Knees%20You%20Rise%20Up!.mp3",
-    "tags": [
-      "empowering"
-    ]
-  },
-  {
-    "id": "burr-you-disgust-me-ah-so-you-ve-discussed-me",
-    "label": "Burr, You **Disgust** Me. Ah, So You've Discussed Me!",
-    "character": [
-      "Angelica",
-      "Burr"
-    ],
-    "song": "The Schuyler Sisters",
-    "audioUrl": "Burr%2C%20You%20Disgust%20Me.%20Ah%2C%20So%20You've%20Discussed%20Me!.mp3",
-    "tags": [
-      "ew",
-      "iconic",
-      "funny",
-      "lol"
-    ]
-  },
-  {
-    "id": "eliza",
-    "label": "Eliza!",
-    "character": "Eliza",
-    "song": "The Schuyler Sisters",
-    "audioUrl": "Eliza!.mp3",
-    "tags": [
-      "name"
-    ]
-  },
-  {
-    "id": "angelica",
-    "label": "Angelica!",
-    "character": "Angelica",
-    "song": "The Schuyler Sisters",
-    "audioUrl": "Angelica!.mp3",
-    "tags": [
-      "iconic",
-      "name"
-    ]
-  },
-  {
-    "id": "and-when-i-meet-thomas-jefferson-imma-compel-him-to-include-women-in-the-sequel-work",
-    "label": "And When I Meet Thomas Jefferson, Imma Compel Him to Include Women in the Sequel! *Work!*",
-    "character": "Angelica",
-    "song": "The Schuyler Sisters",
-    "audioUrl": "And%20When%20I%20Meet%20Thomas%20Jefferson%2C%20Imma%20Compel%20Him%20to%20Include%20Women%20in%20the%20Sequel!%20Work!.mp3",
-    "tags": [
-      "iconic",
-      "work"
-    ]
-  },
-  {
-    "id": "so-men-say-that-i-m-intense-or-i-m-insane",
-    "label": "So Men Say That I'm Intense or I'm Insane",
-    "character": "Angelica",
-    "song": "The Schuyler Sisters",
-    "audioUrl": "So%20Men%20Say%20That%20I'm%20Intense%20or%20I'm%20Insane.mp3",
-    "tags": [
-      "iconic",
-      "work"
-    ]
-  },
-  {
-    "id": "i-m-looking-for-a-mind-at-work",
-    "label": "I'm Looking for a Mind at Work",
-    "character": "Angelica",
-    "song": "The Schuyler Sisters",
-    "audioUrl": "I'm%20Looking%20for%20a%20Mind%20at%20Work.mp3",
-    "tags": [
-      "iconic",
-      "work"
+      "argue"
     ]
   },
   {
@@ -601,30 +1032,13 @@
     ]
   },
   {
-    "id": "and-peggy",
-    "label": "*And Peggy!*",
-    "character": "Peggy",
+    "id": "work",
+    "label": "**Work!**",
+    "character": "Company",
     "song": "The Schuyler Sisters",
-    "audioUrl": "And%20Peggy!.mp3",
+    "audioUrl": "Work!.mp3",
     "tags": [
-      "iconic",
-      "name"
-    ]
-  },
-  {
-    "id": "angelica-peggy-eliza-work",
-    "label": "Angelica! Peggy! Eliza! *Work!*",
-    "character": [
-      "Angelica",
-      "Eliza",
-      "Peggy"
-    ],
-    "song": "The Schuyler Sisters",
-    "audioUrl": "Angelica!%20Peggy!%20Eliza!%20Work!.mp3",
-    "tags": [
-      "iconic",
-      "work",
-      "trio"
+      "iconic"
     ]
   },
   {
@@ -639,6 +1053,31 @@
     ]
   },
   {
+    "id": "yo-what-time-is-it",
+    "label": "Yo, What Time Is It?",
+    "character": "Laurens",
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "Yo%2C%20What%20Time%20Is%20It%3F.mp3",
+    "tags": [
+      "drunk",
+      "loud"
+    ]
+  },
+  {
+    "id": "you-punched-the-bursar-yes",
+    "label": "You Punched the Bursar...? *Yes!*",
+    "character": [
+      "Hamilton",
+      "Burr"
+    ],
+    "song": "Aaron Burr, Sir",
+    "audioUrl": "You%20Punched%20the%20Bursar...%3F%20Yes!.mp3",
+    "tags": [
+      "funny",
+      "iconic"
+    ]
+  },
+  {
     "id": "you-want-a-revolution-i-want-a-revelation",
     "label": "You Want a Revolution, I Want a *Revelation!*",
     "character": "Angelica",
@@ -647,38 +1086,6 @@
     "tags": [
       "iconic",
       "work"
-    ]
-  },
-  {
-    "id": "i-been-reading-common-sense-by-thomas-paine",
-    "label": "I Been Reading *'Common Sense'* by Thomas Paine",
-    "character": "Angelica",
-    "song": "The Schuyler Sisters",
-    "audioUrl": "I%20Been%20Reading%20'Common%20Sense'%20by%20Thomas%20Paine.mp3",
-    "tags": [
-      "iconic",
-      "work"
-    ]
-  },
-  {
-    "id": "i-m-a-trust-fund-baby-you-can-trust-me",
-    "label": "I'm a Trust Fund, Baby. You Can Trust Me.",
-    "character": "Burr",
-    "song": "The Schuyler Sisters",
-    "audioUrl": "I'm%20a%20Trust%20Fund%2C%20Baby.%20You%20Can%20Trust%20Me..mp3",
-    "tags": [
-      "ew",
-      "men"
-    ]
-  },
-  {
-    "id": "work",
-    "label": "**Work!**",
-    "character": "Company",
-    "song": "The Schuyler Sisters",
-    "audioUrl": "Work!.mp3",
-    "tags": [
-      "iconic"
     ]
   }
 ]
