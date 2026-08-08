@@ -1,9 +1,12 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import type { Clip } from "@/lib/clips";
 import { resolveAudioUrl } from "@/lib/clips";
 import { playClip, stopClip, useIsPlaying } from "@/lib/audioManager";
 import { toggleFavorite, useIsFavorite } from "@/lib/favorites";
+
+const TAG_REVEAL_DELAY_MS = 600;
 
 function PlayIcon() {
   return (
@@ -67,6 +70,11 @@ export function ClipButton({ clip }: ClipButtonProps) {
   const playing = useIsPlaying(clip.id);
   const favorite = useIsFavorite(clip.id);
   const plainLabel = clip.label.replace(/\*\*(.+?)\*\*|\*(.+?)\*/g, "$1$2");
+  const hasTags = Boolean(clip.tags?.length);
+  const [tagsVisible, setTagsVisible] = useState(false);
+  const hoverTimeout = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+
+  useEffect(() => () => clearTimeout(hoverTimeout.current), []);
 
   const handlePlayClick = () => {
     if (playing) {
@@ -76,8 +84,20 @@ export function ClipButton({ clip }: ClipButtonProps) {
     }
   };
 
+  const handleMouseEnter = () => {
+    if (!hasTags) return;
+    hoverTimeout.current = setTimeout(() => setTagsVisible(true), TAG_REVEAL_DELAY_MS);
+  };
+
+  const handleMouseLeave = () => {
+    clearTimeout(hoverTimeout.current);
+    setTagsVisible(false);
+  };
+
   return (
     <div
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
       className={`clip-button group relative flex aspect-square flex-col items-stretch rounded-xl border transition-colors ${
         playing
           ? "clip-playing border-[var(--color-accent)] bg-[var(--color-accent)]/10 text-[var(--color-accent)]"
@@ -109,6 +129,16 @@ export function ClipButton({ clip }: ClipButtonProps) {
       >
         <StarIcon filled={favorite} />
       </button>
+      {hasTags && (
+        <div
+          aria-hidden="true"
+          className={`pointer-events-none absolute inset-x-0 bottom-0 rounded-b-xl bg-[var(--color-background)]/90 px-2 py-1 text-center text-[9px] leading-tight text-[var(--color-foreground)] transition-opacity duration-300 ${
+            tagsVisible ? "opacity-100" : "opacity-0"
+          }`}
+        >
+          {clip.tags!.join(" · ")}
+        </div>
+      )}
     </div>
   );
 }
