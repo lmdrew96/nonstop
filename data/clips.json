@@ -24,8 +24,20 @@
     ]
   },
   {
+    "id": "alexander-er-her-errrr",
+    "label": "*Alexander-er-her-errrr!*",
+    "character": "Washington",
+    "song": "Guns and Ships",
+    "audioUrl": "Alexander-her-errrrr!.mp3",
+    "tags": [
+      "run",
+      "okay george",
+      "get it"
+    ]
+  },
+  {
     "id": "alexander-hamilton",
-    "label": "Alexander Hamilton.",
+    "label": "*Alexander Hamilton.*",
     "character": "Hamilton",
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/Alexander%20Hamilton%3F.mp3",
@@ -42,6 +54,26 @@
     "audioUrl": "Alexander%20Hamilton..mp3",
     "tags": [
       "name"
+    ]
+  },
+  {
+    "id": "alexander-hamilton-3",
+    "label": "*\"Alexander Hamilton!\"*",
+    "character": "Washington",
+    "song": "Guns and Ships",
+    "audioUrl": "%22Alexander%20Hamilton!%22.mp3",
+    "tags": [
+      "soft"
+    ]
+  },
+  {
+    "id": "alexander-hamilton-4",
+    "label": "*\"Alexander Hamilton.\"*",
+    "character": "Washington",
+    "song": "Guns and Ships",
+    "audioUrl": "%22Alexander%20Hamilton.%22.mp3",
+    "tags": [
+      "so calm"
     ]
   },
   {
@@ -109,6 +141,20 @@
     "tags": [
       "salute",
       "iconic"
+    ]
+  },
+  {
+    "id": "and-i-m-never-gonna-stop-until-i-make-em-drop-and-i-burn-em-up-and-i-scatter-the-remains",
+    "label": "And I'm Never Gonna Stop Until I Make 'em Drop! I'll Burn 'em Up and Scatter Their Remains!",
+    "character": "Lafayette",
+    "song": "Guns and Ships",
+    "audioUrl": "And%20I'm%20Never%20Gonna%20Stop%20Until%20I%20Make%20'em%20Drop%20and%20I%20Burn%20'em%20Up%20and%20I%20Scatter%20the%20Remains!.mp3",
+    "tags": [
+      "get it",
+      "french",
+      "accent",
+      "drill",
+      "violent"
     ]
   },
   {
@@ -244,6 +290,16 @@
     ]
   },
   {
+    "id": "can-we-agree-that-duels-are-dumb-and-immature",
+    "label": "Can We Agree that Duels Are Dumb and Immature?",
+    "character": "Burr",
+    "song": "Ten Duel Commandments",
+    "audioUrl": "Can%20We%20Agree%20that%20Duels%20Are%20Dumb%20and%20Immature%3F.mp3",
+    "tags": [
+      "nope"
+    ]
+  },
+  {
     "id": "congress-writes-george-attack-the-british-forces",
     "label": "Congress Writes: George! Attack the British Forces!",
     "character": "Hamilton",
@@ -358,7 +414,7 @@
   },
   {
     "id": "everyone-attack-retreat-attack-retreat",
-    "label": "Everyone Attack! Retreat! Attack! Retreat!",
+    "label": "Everyone Attack! *Retreat!* Attack! *Retreat!*",
     "character": [
       "Washington",
       "Lee"
@@ -370,8 +426,46 @@
     ]
   },
   {
+    "id": "everyone-give-it-up-for-america-s-favorite-fightin-frenchman",
+    "label": "**EVERYONE GIVE IT UP FOR AMERICA'S FAVORITE FIGHTIN' FRENCHMAN!!!**",
+    "character": "Burr",
+    "song": "Guns and Ships",
+    "audioUrl": "EVERYONE%20GIVE%20IT%20UP%20FOR%20AMERICA'S%20FAVORITE%20FIGHTIN'%20FRENCHMAN!!!.mp3",
+    "tags": [
+      "okay burr",
+      "fuck yeah",
+      "true",
+      "iconic"
+    ]
+  },
+  {
+    "id": "get-ya-right-hand-man-back-ya-know-ya-gotta-getcha-right-hand-man-back",
+    "label": "Get Ya Right Hand Man Back! Ya Know Ya Gotta Getcha Right Hand Man Back!",
+    "character": "Lafayette",
+    "song": "Guns and Ships",
+    "audioUrl": "Get%20Ya%20Right%20Hand%20Man%20Back!%20Ya%20Know%20Ya%20Gotta%20Getcha%20Right%20Hand%20Man%20Back!.mp3",
+    "tags": [
+      "get it",
+      "french",
+      "accent",
+      "drill"
+    ]
+  },
+  {
+    "id": "go-home-alexander",
+    "label": "Go Home, Alexander.",
+    "character": "Washington",
+    "song": "Meet Me Inside",
+    "audioUrl": "Go%20Home%2C%20Alexander..mp3",
+    "tags": [
+      "damn",
+      "mufasa",
+      "stern"
+    ]
+  },
+  {
     "id": "ha",
-    "label": "Ha!",
+    "label": "*Ha!*",
     "character": "Eliza",
     "song": "Helpless",
     "audioUrl": "Ha!.mp3",
@@ -382,13 +476,26 @@
   },
   {
     "id": "ha-that-doesn-t-mean-i-want-him-any-less",
-    "label": "Ha! That Doesn't Mean I Want Him Any Less.",
+    "label": "*Ha!* That Doesn't Mean I Want Him Any Less.",
     "character": "Angelica",
     "song": "Satisfied",
     "audioUrl": "Ha!%20That%20Doesn't%20Mean%20I%20Want%20Him%20Any%20Less..mp3",
     "tags": [
       "you crazy angelica",
       "love"
+    ]
+  },
+  {
+    "id": "hamilton-sir-meet-me-inside",
+    "label": "Hamilton! *Sir?* **Meet Me Inside.**",
+    "character": [
+      "Washington",
+      "Hamilton"
+    ],
+    "song": "Meet Me Inside",
+    "audioUrl": "Hamilton!%20Sir%3F%20Meet%20Me%20Inside..mp3",
+    "tags": [
+      "oh shit"
     ]
   },
   {
@@ -428,7 +535,7 @@
   },
   {
     "id": "he-shits-the-bed-at-the-battle-of-monmouth",
-    "label": "He Shits the Bed at the Battle of Monmouth!",
+    "label": "**He Shits the Bed at the Battle of Monmouth!**",
     "character": [
       "Hamilton",
       "Laurens",
@@ -467,6 +574,17 @@
     ]
   },
   {
+    "id": "here-comes-the-general-2",
+    "label": "*Here Comes the General!!*",
+    "character": "Company",
+    "song": "Meet Me Inside",
+    "audioUrl": "Here%20Comes%20the%20General!!.mp3",
+    "tags": [
+      "urgent",
+      "oh shit"
+    ]
+  },
+  {
     "id": "here-comes-the-general-rise-up",
     "label": "Here Comes the General! *Rise Up!*",
     "character": [
@@ -496,7 +614,7 @@
   },
   {
     "id": "hit-em-quick-get-out-fast-chick-a-blaow",
-    "label": "Hit 'em Quick. Get Out Fast. Chick-a-Blaow!",
+    "label": "Hit 'em Quick. Get Out Fast. *Chick-a-Blaow!*",
     "character": [
       "Washington",
       "Hamilton"
@@ -516,6 +634,17 @@
     "tags": [
       "iconic",
       "somebody help this man"
+    ]
+  },
+  {
+    "id": "how-does-a-rag-tag-volunteer-army-in-need-of-a-shower-somehow-defeat-a-global-superpower",
+    "label": "How Does a Rag Tag Volunteer Army in Need of a Shower Somehow Defeat a Global Superpower?",
+    "character": "Burr",
+    "song": "Guns and Ships",
+    "audioUrl": "How%20Does%20a%20Rag%20Tag%20Volunteer%20Army%20in%20Need%20of%20a%20Shower%20Somehow%20Defeat%20a%20Global%20Superpower%3F.mp3",
+    "tags": [
+      "okay burr",
+      "iconic"
     ]
   },
   {
@@ -583,8 +712,21 @@
     ]
   },
   {
+    "id": "i-know-you-gotta-put-some-thought-into-the-letter-but-the-sooner-the-better-to-getcha-right-hand-man-back",
+    "label": "I Know You Gotta Put Some Thought Into the Letter, But the Sooner the Better to Getcha Right Hand Man Back!",
+    "character": "Lafayette",
+    "song": "Guns and Ships",
+    "audioUrl": "I%20Know%20You%20Gotta%20Put%20Some%20Thought%20Into%20the%20Letter%2C%20But%20the%20Sooner%20the%20Better%20to%20Getcha%20Right%20Hand%20Man%20Back!.mp3",
+    "tags": [
+      "get it",
+      "french",
+      "accent",
+      "drill"
+    ]
+  },
+  {
     "id": "i-m-a-general-wheee",
-    "label": "I'm a General! Wheee!",
+    "label": "I'm a General! *Wheee!*",
     "character": "Lee",
     "song": "Stay Alive",
     "audioUrl": "I'm%20a%20General!%20Wheee!.mp3",
@@ -671,6 +813,21 @@
     ]
   },
   {
+    "id": "i-m-takin-this-horse-by-the-reigns-makin-redcoats-redder-with-bloodstains",
+    "label": "I'm Takin' this Horse by the Reigns, Makin' Redcoats Redder with Bloodstains!",
+    "character": "Lafayette",
+    "song": "Guns and Ships",
+    "audioUrl": "I'm%20Takin'%20this%20Horse%20by%20the%20Reigns%2C%20Makin'%20Redcoats%20Redder%20with%20Bloodstains!.mp3",
+    "tags": [
+      "get it",
+      "french",
+      "accent",
+      "drill",
+      "violent",
+      "iconic"
+    ]
+  },
+  {
     "id": "i-may-have-punched-him-it-s-a-blur-sir",
     "label": "I *May* Have Punched Him. It's a Blur, Sir.",
     "character": "Hamilton",
@@ -694,7 +851,7 @@
   },
   {
     "id": "i-shoot-back-we-have-resorted-to-eating-our-horses",
-    "label": "I Shoot Back: We Have Resorted to Eating Our Horses.",
+    "label": "I Shoot Back: *We Have Resorted to Eating Our Horses.*",
     "character": "Hamilton",
     "song": "Stay Alive",
     "audioUrl": "I%20Shoot%20Back%3A%20We%20Have%20Resorted%20to%20Eating%20Our%20Horses..mp3",
@@ -744,7 +901,7 @@
   },
   {
     "id": "in-new-york-you-can-be-a-new-helpless-man",
-    "label": "In New York You Can Be a New (Helpless!) Man!",
+    "label": "In New York You Can Be a New *Helpless!* Man!",
     "character": [
       "Femmes",
       "Eliza"
@@ -784,7 +941,7 @@
   },
   {
     "id": "is-he-in-jersey",
-    "label": "Is He in Jersey?",
+    "label": "*Is He in Jersey?*",
     "character": "Hamilton",
     "song": "Farmer Refuted",
     "audioUrl": "Is%20He%20in%20Jersey%3F.mp3",
@@ -804,6 +961,19 @@
       "witty",
       "get it"
     ]
+  },
+  {
+    "id": "it-s-the-ten-duel-commandments",
+    "label": "It's the Ten Duel Commandments!",
+    "character": [
+      "Burr",
+      "Hamilton",
+      "Laurens",
+      "Lee"
+    ],
+    "song": "Ten Duel Commandments",
+    "audioUrl": "It's%20the%20Ten%20Duel%20Commandments.mp3",
+    "tags": []
   },
   {
     "id": "it-s-time-to-take-a-shot",
@@ -838,6 +1008,26 @@
     "audioUrl": "Ladies%20and%20Gentlemen!.mp3",
     "tags": [
       "announce"
+    ]
+  },
+  {
+    "id": "lafayette",
+    "label": "*Lafayette!*",
+    "character": "Company",
+    "song": "Guns and Ships",
+    "audioUrl": "Lafayette!.mp3",
+    "tags": [
+      "iconic"
+    ]
+  },
+  {
+    "id": "lafayette-2",
+    "label": "*Lafayette!!*",
+    "character": "Company",
+    "song": "Guns and Ships",
+    "audioUrl": "Lafayette!!.mp3",
+    "tags": [
+      "everyone's favorite fightin' frenchman"
     ]
   },
   {
@@ -900,6 +1090,16 @@
     ]
   },
   {
+    "id": "look-em-in-the-eye-aim-no-higher-summon-all-the-courage-you-require",
+    "label": "Look 'em In the Eye, Aim No Higher. Summon All the Courage You Require.",
+    "character": "Hamilton",
+    "song": "Ten Duel Commandments",
+    "audioUrl": "Look%20'em%20In%20the%20Eye%2C%20Aim%20No%20Higher.%20Summon%20All%20the%20Courage%20You%20Require..mp3",
+    "tags": [
+      "iconic"
+    ]
+  },
+  {
     "id": "may-you-always-be-satisfied",
     "label": "May You Always Be Satisfied!",
     "character": "Angelica",
@@ -953,6 +1153,26 @@
     ]
   },
   {
+    "id": "meet-him-meet-him-inside",
+    "label": "Meet Him Meet Him Inside",
+    "character": "Company",
+    "song": "Meet Me Inside",
+    "audioUrl": "Meet%20Him%20Meet%20Him%20Inside.mp3",
+    "tags": [
+      "oh shit"
+    ]
+  },
+  {
+    "id": "most-disputes-die-and-no-one-shoots",
+    "label": "Most Disputes Die and No One Shoots!",
+    "character": "Company",
+    "song": "Ten Duel Commandments",
+    "audioUrl": "Most%20Disputes%20Die%20and%20No%20One%20Shoots!.mp3",
+    "tags": [
+      "iconic"
+    ]
+  },
+  {
     "id": "my-father-has-no-sons-so-i-m-the-one-who-has-to-social-climb-for-one",
     "label": "My Father Has No Sons, So I'm the One Who Has to Social Climb for One.",
     "character": "Angelica",
@@ -999,7 +1219,7 @@
   },
   {
     "id": "nice-going-angelica-he-was-right-you-will-never-be-satisfied",
-    "label": "Nice Going Angelica! He Was Right, You Will Never Be Satisfied.",
+    "label": "*Nice Going Angelica!* He Was Right, You Will Never Be Satisfied.",
     "character": "Angelica",
     "song": "Satisfied",
     "audioUrl": "Nice%20Going%20Angelica!%20He%20Was%20Right%2C%20You%20Will%20Never%20Be%20Satisfied..mp3",
@@ -1019,6 +1239,19 @@
       "psycho",
       "insane",
       "so calm"
+    ]
+  },
+  {
+    "id": "no-one-has-more-resilience-or-matches-my-practical-tactical-brilliance",
+    "label": "No One Has More Resilience or Matches My Practical, Tactical Brilliance!",
+    "character": "Lafayette",
+    "song": "Guns and Ships",
+    "audioUrl": "No%20One%20Has%20More%20Resilience%20or%20Matches%20My%20Practical%2C%20Tactical%20Brilliance!.mp3",
+    "tags": [
+      "get it",
+      "french",
+      "accent",
+      "drill"
     ]
   },
   {
@@ -1051,6 +1284,17 @@
     "tags": [
       "iconic",
       "awkward"
+    ]
+  },
+  {
+    "id": "one-two-three-four-five-six-seven-eight-nine",
+    "label": "*One, Two, Three, Four, Five, Six, Seven, Eight, Nine!*",
+    "character": "Company",
+    "song": "Ten Duel Commandments",
+    "audioUrl": "One%2C%20Two%2C%20Three%2C%20Four%2C%20Five%2C%20Six%2C%20Seven%2C%20Eight%2C%20Nine!.mp3",
+    "tags": [
+      "counting",
+      "numbers"
     ]
   },
   {
@@ -1091,7 +1335,7 @@
   },
   {
     "id": "oooh-i-do-i-do-i-do-i-dooo",
-    "label": "Oooh! I do! I do! I do! I dooo!",
+    "label": "*Oooh!* I do! I do! I do! I dooo!",
     "character": "Eliza",
     "song": "Helpless",
     "audioUrl": "Oooh!%20I%20do!%20I%20do!%20I%20do!%20I%20dooo!.mp3",
@@ -1136,8 +1380,18 @@
     ]
   },
   {
+    "id": "pick-a-place-to-die-where-it-s-high-and-dry",
+    "label": "Pick a Place to Die Where It's High and Dry!",
+    "character": "Company",
+    "song": "Ten Duel Commandments",
+    "audioUrl": "Pick%20a%20Place%20to%20Die%20Where%20It's%20High%20and%20Dry!.mp3",
+    "tags": [
+      "iconic"
+    ]
+  },
+  {
     "id": "raise-a-glass-to-freedom-ayyy",
-    "label": "Raise a Glass to Freedom! Ayyy!",
+    "label": "Raise a Glass to Freedom! *Ayyy!*",
     "character": [
       "Lafayette",
       "Laurens",
@@ -1196,7 +1450,7 @@
   },
   {
     "id": "show-time",
-    "label": "Show Time!",
+    "label": "*Show Time!*",
     "character": [
       "Laurens",
       "Mulligan"
@@ -1229,6 +1483,32 @@
       "le gasp",
       "shook",
       "audacity"
+    ]
+  },
+  {
+    "id": "sir-he-knows-what-to-do-in-the-trench-ingenuitive-and-fluent-in-french-i-mean",
+    "label": "Sir, He Knows What to do in the Trench. Ingenuitive and Fluent in French! I Mean—",
+    "character": "Lafayette",
+    "song": "Guns and Ships",
+    "audioUrl": "Sir%2C%20He%20Knows%20What%20to%20do%20in%20the%20Trench.%20Ingenuitive%20and%20Fluent%20in%20French!%20I%20Mean%E2%80%94.mp3",
+    "tags": [
+      "get it",
+      "french",
+      "accent",
+      "drill"
+    ]
+  },
+  {
+    "id": "sir-you-re-gonna-have-to-use-him-eventually-what-s-he-gonna-do-on-the-bench-ami",
+    "label": "Sir, You're Gonna Have to Use Him Eventually! What's He Gonna Do on the Bench, *Ami*?",
+    "character": "Lafayette",
+    "song": "Guns and Ships",
+    "audioUrl": "Sir%2C%20You're%20Gonna%20Have%20to%20Use%20Him%20Eventually!%20What's%20He%20Gonna%20Do%20on%20the%20Bench%2C%20Ami%3F.mp3",
+    "tags": [
+      "get it",
+      "french",
+      "accent",
+      "drill"
     ]
   },
   {
@@ -1265,12 +1545,22 @@
   },
   {
     "id": "stay-alive",
-    "label": "Stay Alive",
+    "label": "*Stay Alive*",
     "character": "Eliza",
     "song": "Stay Alive",
     "audioUrl": "Stay%20Alive.mp3",
     "tags": [
       "haunting"
+    ]
+  },
+  {
+    "id": "sure-but-your-man-has-to-answer-for-his-words-burr",
+    "label": "Sure. But Your Man Has to Answer for His Words, Burr.",
+    "character": "Hamilton",
+    "song": "Ten Duel Commandments",
+    "audioUrl": "Sure.%20But%20Your%20Man%20Has%20to%20Answer%20for%20His%20Words%2C%20Burr..mp3",
+    "tags": [
+      "touche"
     ]
   },
   {
@@ -1286,7 +1576,7 @@
   },
   {
     "id": "tell-the-king-casse-toi",
-    "label": "Tell the King \"*Casse-Toi!*\"",
+    "label": "Tell the King *\"Casse-Toi!\"*",
     "character": "Lafayette",
     "song": "Aaron Burr, Sir",
     "audioUrl": "Tell%20the%20King%20%22Casse-Toi!%22.mp3",
@@ -1318,8 +1608,18 @@
     ]
   },
   {
+    "id": "that-s-an-order-from-your-commander",
+    "label": "**That's an Order from Your Commander!**",
+    "character": "Washington",
+    "song": "Meet Me Inside",
+    "audioUrl": "That's%20an%20Order%20from%20Your%20Commander!.mp3",
+    "tags": [
+      "oh shit"
+    ]
+  },
+  {
     "id": "the-best-thing-he-can-do-for-the-revolution-is-turn-and-go-back-to-plantin-tobacco-at-mt-vernon",
-    "label": "The Best Thing He Can Do for the Revolution Is Turn and Go Back to Plantin' Tobacco at Mt. Vernon!",
+    "label": "*The Best Thing He Can Do for the Revolution Is Turn and Go Back to Plantin' Tobacco at Mt. Vernon!*",
     "character": "Lee",
     "song": "Stay Alive",
     "audioUrl": "The%20Best%20Thing%20He%20Can%20Do%20for%20the%20Revolution%20Is%20Turn%20and%20Go%20Back%20to%20Plantin'%20Tobacco%20at%20Mt.%20Vernon!.mp3",
@@ -1330,12 +1630,26 @@
   },
   {
     "id": "the-moment-you-ve-been-waiting-for",
-    "label": "The Moment You've Been Waiting For!",
+    "label": "*The Moment You've Been Waiting For!*",
     "character": "Burr",
     "song": "Right Hand Man",
     "audioUrl": "The%20Moment%20You've%20Been%20Waiting%20For!.mp3",
     "tags": [
       "announce"
+    ]
+  },
+  {
+    "id": "then-count",
+    "label": "Then, Count!",
+    "character": [
+      "Hamilton",
+      "Company"
+    ],
+    "song": "Ten Duel Commandments",
+    "audioUrl": "Then%2C%20Count!.mp3",
+    "tags": [
+      "fire",
+      "numbers"
     ]
   },
   {
@@ -1357,6 +1671,16 @@
     "audioUrl": "They're%20Batterin'%20Down%20the%20Battery!%20Check%20the%20Damages!.mp3",
     "tags": [
       "flow"
+    ]
+  },
+  {
+    "id": "this-should-be-fun",
+    "label": "*This Should Be Fun...*",
+    "character": "Burr",
+    "song": "Meet Me Inside",
+    "audioUrl": "This%20Should%20Be%20Fun....mp3",
+    "tags": [
+      "wow"
     ]
   },
   {
@@ -1386,7 +1710,7 @@
   },
   {
     "id": "to-the-bride-2",
-    "label": "To the Bride!!",
+    "label": "*To the Bride!!*",
     "character": "Angelica",
     "song": "Satisfied",
     "audioUrl": "To%20the%20Bride!!.mp3",
@@ -1399,7 +1723,7 @@
   },
   {
     "id": "to-the-groom",
-    "label": "To the Groom!!",
+    "label": "*To the Groom!!*",
     "character": "Angelica",
     "song": "Satisfied",
     "audioUrl": "To%20the%20Groom!!.mp3",
@@ -1412,7 +1736,7 @@
   },
   {
     "id": "to-the-revolution",
-    "label": "To the Revolution!",
+    "label": "*To the Revolution!*",
     "character": "Company",
     "song": "Satisfied",
     "audioUrl": "To%20the%20Revolution!.mp3",
@@ -1446,7 +1770,7 @@
   },
   {
     "id": "washington-cannot-be-left-alone-to-his-devices",
-    "label": "Washington Cannot Be Left Alone to His Devices!",
+    "label": "*Washington Cannot Be Left Alone to His Devices!*",
     "character": "Lee",
     "song": "Stay Alive",
     "audioUrl": "Washington%20Cannot%20Be%20Left%20Alone%20to%20His%20Devices!.mp3",
@@ -1457,12 +1781,25 @@
   },
   {
     "id": "wass-yo-name-man",
-    "label": "Wass Yo Name, Man?",
+    "label": "*Wass Yo Name, Man?*",
     "character": "Burr",
     "song": "Alexander Hamilton",
     "audioUrl": "/audio/Wass%20Yo%20Name%20Man%3F.mp3",
     "tags": [
       "hype"
+    ]
+  },
+  {
+    "id": "watch-me-engagin-em-escapin-em-enragin-em-i-m",
+    "label": "Watch Me Engagin' 'em, Escapin' 'em, Enragin' 'em! I'm–",
+    "character": "Lafayette",
+    "song": "Guns and Ships",
+    "audioUrl": "Watch%20Me%20Engagin'%20'em%2C%20Escapin'%20'em%2C%20Enragin'%20'em!%20I'm%E2%80%94.mp3",
+    "tags": [
+      "get it",
+      "french",
+      "accent",
+      "drill"
     ]
   },
   {
@@ -1494,7 +1831,7 @@
   },
   {
     "id": "we-re-gonna-fly-a-lot-of-flags-half-mast-raise-a-glass",
-    "label": "We're Gonna Fly a Lot of Flags Half-mast. Raise a Glass!",
+    "label": "We're Gonna Fly a Lot of Flags Half-mast. *Raise a Glass!*",
     "character": [
       "Washington",
       "Lafayette",
@@ -1509,7 +1846,7 @@
   },
   {
     "id": "well-i-heard-ya-got-a-special-someone-on-the-side-burr-what-are-you-tryna-hide-burr",
-    "label": "Well I Heard Ya Got a Special Someone on the Side, Burr. What Are You Tryna Hide, Burr?",
+    "label": "Well *I* Heard Ya Got a Special Someone on the Side, Burr. What Are You Tryna Hide, Burr?",
     "character": [
       "Laurens",
       "Hamilton"
@@ -1524,7 +1861,7 @@
   },
   {
     "id": "well-if-it-isn-t-aaron-burr",
-    "label": "Well! If It Isn't Aaron Burr!",
+    "label": "*Well!* If It Isn't Aaron Burr!",
     "character": "Hamilton",
     "song": "The Story of Tonight",
     "audioUrl": "Well!%20If%20It%20Isn't%20Aaron%20Burr!.mp3",
@@ -1602,6 +1939,16 @@
     ]
   },
   {
+    "id": "with-his-life-we-both-know-that-s-absurd-sir",
+    "label": "With His *Life?* We Both Know That's *Absurd,* Sir!",
+    "character": "Burr",
+    "song": "Ten Duel Commandments",
+    "audioUrl": "With%20His%20Life%3F%20We%20Both%20Know%20That's%20Absurd%2C%20Sir!.mp3",
+    "tags": [
+      "fair point"
+    ]
+  },
+  {
     "id": "woah-oah-oah-work",
     "label": "Woah-oah-oah! *Work!*",
     "character": "Angelica",
@@ -1645,7 +1992,7 @@
   },
   {
     "id": "you-are-the-worst-burr",
-    "label": "You Are the Worst, Burr.",
+    "label": "*You Are the Worst, Burr.*",
     "character": "Lafayette",
     "song": "The Story of Tonight",
     "audioUrl": "You%20Are%20the%20Worst%2C%20Burr..mp3",
@@ -1668,6 +2015,22 @@
     ]
   },
   {
+    "id": "you-re-absolutely-right-john-shoulda-shot-him-in-the-mouth-that-woulda-shut-him-up",
+    "label": "You're Absolutely Right. John Shoulda Shot Him in the Mouth. That Woulda Shut Him Up.",
+    "character": "Hamilton",
+    "song": "Meet Me Inside",
+    "audioUrl": "You're%20Absolutely%20Right.%20John%20Shoulda%20Shot%20Him%20in%20the%20Mouth.%20That%20Woulda%20Shut%20Him%20Up..mp3",
+    "tags": [
+      "yes",
+      "got him",
+      "oh shit",
+      "iconic",
+      "okay alexander",
+      "violent",
+      "real"
+    ]
+  },
+  {
     "id": "you-want-a-revolution-i-want-a-revelation",
     "label": "You Want a Revolution, I Want a *Revelation!*",
     "character": "Angelica",
@@ -1676,6 +2039,19 @@
     "tags": [
       "iconic",
       "work"
+    ]
+  },
+  {
+    "id": "you-want-to-fight-for-your-land-back",
+    "label": "*You Want to Fight for Your Land Back?!*",
+    "character": "Lafayette",
+    "song": "Guns and Ships",
+    "audioUrl": "You%20Want%20to%20Fight%20for%20Your%20Land%20Back%3F!.mp3",
+    "tags": [
+      "get it",
+      "french",
+      "accent",
+      "drill"
     ]
   }
 ]
