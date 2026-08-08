@@ -41,15 +41,15 @@ export function getSongs(clips: Clip[] = getAllClips()): string[] {
 }
 
 export interface ClipFilters {
-  character?: string;
-  song?: string;
+  characters?: string[];
+  songs?: string[];
 }
 
-export function filterClips(clips: Clip[], { character, song }: ClipFilters): Clip[] {
+export function filterClips(clips: Clip[], { characters, songs }: ClipFilters): Clip[] {
   return clips.filter(
     (c) =>
-      (!character || characterList(c.character).includes(character)) &&
-      (!song || c.song === song),
+      (!characters?.length || characterList(c.character).some((name) => characters.includes(name))) &&
+      (!songs?.length || songs.includes(c.song)),
   );
 }
 
