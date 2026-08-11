@@ -11,6 +11,7 @@
 import { readdirSync, readFileSync, renameSync, writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { parseFile } from "music-metadata";
 
 const rootDir = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const audioDir = path.join(rootDir, "public", "audio");
@@ -51,6 +52,18 @@ function uniqueId(baseId, existingIds) {
   return `${baseId}-${n}`;
 }
 
+async function getDurationMs(filename) {
+  const filePath = path.join(audioDir, filename);
+  if (!existsSync(filePath)) return undefined;
+  try {
+    const { format } = await parseFile(filePath);
+    return format.duration ? Math.round(format.duration * 1000) : undefined;
+  } catch (err) {
+    console.warn(`Could not read duration for "${filename}": ${err.message}`);
+    return undefined;
+  }
+}
+
 const clips = JSON.parse(readFileSync(clipsPath, "utf-8"));
 const knownFilenames = new Set(clips.map((c) => normalizeToFilename(c.audioUrl)));
 const existingIds = new Set(clips.map((c) => c.id));
@@ -74,27 +87,47 @@ const localFiles = rawFiles.map((filename) => {
 
 const newFiles = localFiles.filter((f) => !knownFilenames.has(f));
 
+const clipsMissingDuration = clips.filter((c) => !c.durationMs);
+let backfilledCount = 0;
+for (const clip of clipsMissingDuration) {
+  const durationMs = await getDurationMs(normalizeToFilename(clip.audioUrl));
+  if (durationMs !== undefined) {
+    clip.durationMs = durationMs;
+    backfilledCount++;
+  }
+}
+
 if (newFiles.length === 0) {
-  console.log("clips.json is already up to date with public/audio.");
+  if (backfilledCount > 0) {
+    writeFileSync(clipsPath, `${JSON.stringify(clips, null, 2)}\n`);
+    console.log(`Backfilled durationMs on ${backfilledCount} existing clip${backfilledCount === 1 ? "" : "s"}.`);
+  } else {
+    console.log("clips.json is already up to date with public/audio.");
+  }
   process.exit(0);
 }
 
-const newEntries = newFiles.map((filename) => {
+const newEntries = [];
+for (const filename of newFiles) {
   const label = filename.replace(/\.mp3$/i, "");
   const id = uniqueId(slugify(filename), existingIds);
   existingIds.add(id);
-  return {
+  newEntries.push({
     id,
     label,
     character: "",
     song: "",
     audioUrl: encodeURIComponent(filename),
+    durationMs: await getDurationMs(filename),
     tags: [],
-  };
-});
+  });
+}
 
 writeFileSync(clipsPath, `${JSON.stringify([...clips, ...newEntries], null, 2)}\n`);
 
+if (backfilledCount > 0) {
+  console.log(`Backfilled durationMs on ${backfilledCount} existing clip${backfilledCount === 1 ? "" : "s"}.`);
+}
 console.log(`Added ${newEntries.length} new clip${newEntries.length === 1 ? "" : "s"} to data/clips.json:\n`);
 for (const entry of newEntries) {
   console.log(`  - ${entry.id} ("${entry.label}")`);
