@@ -504,6 +504,19 @@
     "durationMs": 1593
   },
   {
+    "id": "gotta-start-a-new-nation-gotta-meet-my-son",
+    "label": "Gotta Start a New Nation, Gotta Meet My Son!",
+    "character": "Hamilton",
+    "song": "Yorktown (The World Turned Upside Down)",
+    "audioUrl": "Gotta%20Start%20a%20New%20Nation%2C%20Gotta%20Meet%20My%20Son!.mp3",
+    "durationMs": 2560,
+    "tags": [
+      "iconic",
+      "kermit",
+      "lol"
+    ]
+  },
+  {
     "id": "ha",
     "label": "*Ha!*",
     "character": "Eliza",
@@ -608,6 +621,18 @@
       "town crier"
     ],
     "durationMs": 1646
+  },
+  {
+    "id": "hercules-mulligan-i-need-no-introduction-when-you-knock-me-down-i-get-the-fuck-back-up-again",
+    "label": "Hercules Mulligan, I Need No Introduction. When You Knock Me Down, I Get the FUCK Back Up Again!",
+    "character": "Mulligan",
+    "song": "Yorktown (The World Turned Upside Down)",
+    "audioUrl": "Hercules%20Mulligan%2C%20I%20Need%20No%20Introduction.%20When%20You%20Knock%20Me%20Down%2C%20I%20Get%20the%20FUCK%20Back%20Up%20Again!.mp3",
+    "durationMs": 4650,
+    "tags": [
+      "iconic",
+      "cuss"
+    ]
   },
   {
     "id": "here-comes-the-general",
@@ -759,6 +784,18 @@
       "exasperated"
     ],
     "durationMs": 2978
+  },
+  {
+    "id": "i-imagine-death-so-much-it-feels-more-like-a-memory",
+    "label": "I Imagine Death So Much It Feels More Like a Memory",
+    "character": "Hamilton",
+    "song": "Yorktown (The World Turned Upside Down)",
+    "audioUrl": "I%20Imagine%20Death%20So%20Much%20It%20Feels%20More%20Like%20a%20Memory.mp3",
+    "durationMs": 2456,
+    "tags": [
+      "spoken",
+      "soliloquy"
+    ]
   },
   {
     "id": "i-know-my-sister-like-i-know-my-own-mind",
@@ -975,6 +1012,21 @@
       "smooth"
     ],
     "durationMs": 3135
+  },
+  {
+    "id": "immigrants-we-get-the-job-done",
+    "label": "Immigrants, We Get the Job Done!",
+    "character": [
+      "Hamilton",
+      "Lafayette"
+    ],
+    "song": "Yorktown (The World Turned Upside Down)",
+    "audioUrl": "Immigrants%2C%20We%20Get%20the%20Job%20Done!.mp3",
+    "durationMs": 2482,
+    "tags": [
+      "iconic",
+      "true"
+    ]
   },
   {
     "id": "in-new-york-you-can-be-a-new-helpless-man",
@@ -1675,6 +1727,22 @@
     "durationMs": 2273
   },
   {
+    "id": "southern-motherfuckin-democratic-republicans",
+    "label": "**SOUTHERN MOTHERFUCKIN' DEMOCRATIC REPUBLICANS!!**",
+    "character": [
+      "Madison",
+      "Jefferson"
+    ],
+    "song": "Washington on Your Side",
+    "audioUrl": "SOUTHERN%20MOTHERFUCKIN'%20DEMOCRATIC%20REPUBLICANS!!.mp3",
+    "durationMs": 2900,
+    "tags": [
+      "iconic",
+      "ew",
+      "fuck them"
+    ]
+  },
+  {
     "id": "stay-alive",
     "label": "*Stay Alive*",
     "character": "Eliza",
@@ -1768,6 +1836,17 @@
     "durationMs": 5198
   },
   {
+    "id": "the-codeword-is-rochambeau-dig-me",
+    "label": "The Codeword Is Rochambeau, Dig Me?",
+    "character": "Hamilton",
+    "song": "Yorktown (The World Turned Upside Down)",
+    "audioUrl": "The%20Codeword%20Is%20Rochambeau%2C%20Dig%20Me%3F.mp3",
+    "durationMs": 2011,
+    "tags": [
+      "military"
+    ]
+  },
+  {
     "id": "the-moment-you-ve-been-waiting-for",
     "label": "*The Moment You've Been Waiting For!*",
     "character": "Burr",
@@ -1826,6 +1905,17 @@
       "wow"
     ],
     "durationMs": 1019
+  },
+  {
+    "id": "til-the-world-turns-upside-down",
+    "label": "'Til the World Turns Upside Down!",
+    "character": "Hamilton",
+    "song": "Yorktown (The World Turned Upside Down)",
+    "audioUrl": "'Til%20the%20World%20Turns%20Upside%20Down!.mp3",
+    "durationMs": 2586,
+    "tags": [
+      "twang"
+    ]
   },
   {
     "id": "to-remind-you-of-my-love",
@@ -1984,6 +2074,17 @@
       "proud"
     ],
     "durationMs": 1698
+  },
+  {
+    "id": "we-had-a-spy-on-the-inside-that-s-right",
+    "label": "We Had a Spy on the Inside, That's Right!",
+    "character": "Hamilton",
+    "song": "Yorktown (The World Turned Upside Down)",
+    "audioUrl": "We%20Had%20a%20Spy%20on%20the%20Inside%2C%20That's%20Right!.mp3",
+    "durationMs": 2403,
+    "tags": [
+      "iconic"
+    ]
   },
   {
     "id": "we-re-gonna-fly-a-lot-of-flags-half-mast-raise-a-glass",
@@ -2228,21 +2329,5 @@
       "drill"
     ],
     "durationMs": 1254
-  },
-  {
-    "id": "southern-motherfuckin-democratic-republicans",
-    "label": "**SOUTHERN MOTHERFUCKIN' DEMOCRATIC REPUBLICANS!!**",
-    "character": [
-      "Madison",
-      "Jefferson"
-    ],
-    "song": "Washington on Your Side",
-    "audioUrl": "SOUTHERN%20MOTHERFUCKIN'%20DEMOCRATIC%20REPUBLICANS!!.mp3",
-    "durationMs": 2900,
-    "tags": [
-      "iconic",
-      "ew",
-      "fuck them"
-    ]
   }
 ]
